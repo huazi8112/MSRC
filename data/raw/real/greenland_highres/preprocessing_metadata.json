@@ -1,0 +1,149 @@
+{
+  "source": {
+    "official_page": "https://www.iceandclimate.nbi.ku.dk/data/",
+    "download_url": "https://www.iceandclimate.nbi.ku.dk/data/NGRIP_d18O_and_dust_5cm.xls",
+    "workbook": "NGRIP_d18O_and_dust_5cm.xls",
+    "workbook_version": "25 February 2017",
+    "workbook_sha256": "d975b957b2438fa0cdcd07900487ec1c9fd93b83dfa95c5f7624993a6505876f",
+    "sheets": [
+      "NGRIP-1 d18O",
+      "NGRIP-2 d18O and Dust"
+    ],
+    "water_isotope_references": [
+      "10.1038/nature02805",
+      "10.1016/j.epsl.2014.08.022"
+    ]
+  },
+  "raw_splice": {
+    "rule": "NGRIP-1 for ages younger than first NGRIP-2 age; NGRIP-2 thereafter",
+    "age_order": "older_to_younger",
+    "rows": 55463,
+    "age_min_b2k": 26.749999999999996,
+    "age_max_b2k": 59944.5
+  },
+  "regular_5yr": {
+    "yearly_grid_start_age_b2k": 27,
+    "yearly_grid_stop_age_b2k": 59944,
+    "yearly_grid_steps": 59918,
+    "interpolator": "scipy.interpolate.CubicSpline(bc_type='natural')",
+    "anti_alias_and_downsample": "scipy.signal.resample_poly",
+    "anti_alias_window": "Kaiser beta=5.0 FIR (resample_poly default design)",
+    "downsample_factor_from_yearly": 5,
+    "output_steps": 11984,
+    "age_order": "older_to_younger"
+  },
+  "regular_10yr": {
+    "yearly_grid_start_age_b2k": 27,
+    "yearly_grid_stop_age_b2k": 59944,
+    "yearly_grid_steps": 59918,
+    "interpolator": "scipy.interpolate.CubicSpline(bc_type='natural')",
+    "anti_alias_and_downsample": "scipy.signal.resample_poly",
+    "anti_alias_window": "Kaiser beta=5.0 FIR (resample_poly default design)",
+    "downsample_factor_from_yearly": 10,
+    "output_steps": 5992,
+    "age_order": "older_to_younger"
+  },
+  "causal_safe_5yr": {
+    "method": "trailing [endpoint, endpoint+5yr) raw-observation mean in physical older-to-younger time; nearest older observation hold if empty",
+    "one_sided_hold_fraction": 0.00041722296395193593,
+    "future_observations_used": false
+  },
+  "preservation_checks": {
+    "raw_sampling_density": {
+      "median_sampling_interval_years": 0.41666666666606034,
+      "mean_sampling_interval_years": 1.080338790523241,
+      "fraction_interval_gt_5_years": 0.001803036313151347,
+      "fraction_interval_gt_10_years": 0.0
+    },
+    "autocorrelation_at_physical_lags": {
+      "raw_irregular": {
+        "20": {
+          "correlation": 0.6960588083731195,
+          "n_pairs": 39241
+        },
+        "40": {
+          "correlation": 0.6850447947842754,
+          "n_pairs": 39248
+        },
+        "100": {
+          "correlation": 0.6804569180788258,
+          "n_pairs": 39093
+        },
+        "200": {
+          "correlation": 0.6774703929831549,
+          "n_pairs": 39047
+        }
+      },
+      "regular_5yr": {
+        "20": {
+          "correlation": 0.8189940688178039,
+          "n_pairs": 11980
+        },
+        "40": {
+          "correlation": 0.8157898617107391,
+          "n_pairs": 11976
+        },
+        "100": {
+          "correlation": 0.7929872298700066,
+          "n_pairs": 11964
+        },
+        "200": {
+          "correlation": 0.7655090670240315,
+          "n_pairs": 11944
+        }
+      },
+      "regular_10yr": {
+        "20": {
+          "correlation": 0.8813227175827233,
+          "n_pairs": 5990
+        },
+        "40": {
+          "correlation": 0.8756086355856181,
+          "n_pairs": 5988
+        },
+        "100": {
+          "correlation": 0.8502177162822858,
+          "n_pairs": 5982
+        },
+        "200": {
+          "correlation": 0.8207905514144254,
+          "n_pairs": 5972
+        }
+      },
+      "current_20yr_mean": {
+        "20": {
+          "correlation": 0.9421348182456373,
+          "n_pairs": 2999
+        },
+        "40": {
+          "correlation": 0.9321132983206135,
+          "n_pairs": 2998
+        },
+        "100": {
+          "correlation": 0.9023214543688622,
+          "n_pairs": 2995
+        },
+        "200": {
+          "correlation": 0.8685189936888017,
+          "n_pairs": 2990
+        }
+      }
+    },
+    "spectral_log_power_correlation_vs_raw_common_band": {
+      "regular_5yr": 0.9264613413905909,
+      "regular_10yr": 0.9262361112323118,
+      "current_20yr_mean": 0.9064256790389091
+    },
+    "maximum_absolute_autocorrelation_deviation_vs_raw": {
+      "regular_5yr": 0.1307450669264637,
+      "regular_10yr": 0.1905638408013427,
+      "current_20yr_mean": 0.24706850353633814
+    },
+    "common_frequency_band_cycles_per_year": [
+      1.694915254237288e-05,
+      0.025
+    ],
+    "preservation_gate_definition": "5/10yr max |ACF difference| <= 0.20 and log-spectrum correlation >= 0.80",
+    "data_structure_preserved": true
+  }
+}

@@ -1,0 +1,9 @@
+dataset,criterion,best_model,best_value
+csco_stock,auprc,two-stage,0.5111468759757131
+csco_stock,f1,two-stage,0.5263157894736842
+csco_stock,event_mae,rnn,41.91666666666666
+csco_stock,auroc,ewsnet,0.6656096563011457
+measles_london,auprc,two-stage,0.8611111111111112
+measles_london,f1,two-stage,0.5
+measles_london,event_mae,two-stage,3.0
+measles_london,auroc,two-stage,0.84375

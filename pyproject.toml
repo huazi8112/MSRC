@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "msrc-tipping-point"
+version = "0.1.0"
+description = "Multi-scale reservoir computing for tipping-point detection and early warning."
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+license = {file = "LICENSE"}
+authors = [{name = "MSRC Authors"}]
+keywords = ["tipping points", "early warning", "reservoir computing", "time series"]
+dependencies = [
+    "matplotlib>=3.7",
+    "numpy>=1.24,<2.0",
+    "pandas>=2.0",
+    "reservoirpy==0.4.1",
+    "ruptures>=1.1.9",
+    "scikit-learn>=1.3,<1.7",
+    "scipy>=1.10",
+    "torch>=2.0",
+]
+
+[project.optional-dependencies]
+ewsnet = ["tensorflow>=2.13"]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.urls]
+Repository = "https://github.com/huazi8112/MSRC"
+
+[tool.setuptools]
+packages = ["core", "experiments", "baselines", "ablations", "tools"]

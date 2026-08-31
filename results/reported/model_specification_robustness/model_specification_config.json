@@ -1,0 +1,88 @@
+{
+  "batch": 2,
+  "implementation": "same fixed current canonical full slow-fast as Batch 1; no historical alignment shift",
+  "data_root": "data/processed/synthetic",
+  "conditions": [
+    {
+      "dataset": "bistable_2d_nongrad_light",
+      "condition": "2D-medium",
+      "noise_region": "medium",
+      "noise_sigma": 0.26
+    },
+    {
+      "dataset": "bistable_2d_nongrad_light",
+      "condition": "2D-high",
+      "noise_region": "high",
+      "noise_sigma": 0.46
+    },
+    {
+      "dataset": "tilted_bistable",
+      "condition": "Tilted-medium",
+      "noise_region": "medium",
+      "noise_sigma": 0.26
+    },
+    {
+      "dataset": "tilted_bistable",
+      "condition": "Tilted-high",
+      "noise_region": "high",
+      "noise_sigma": 0.46
+    }
+  ],
+  "model_seed_and_rf_random_state": 20260411,
+  "design": "one-factor-at-a-time local perturbation",
+  "parameters": {
+    "reservoir_units": {
+      "field": "rc_reservoir_units",
+      "values": [
+        48,
+        60,
+        72
+      ],
+      "default": 60
+    },
+    "spectral_radius": {
+      "field": "rc_spectral_radius",
+      "values": [
+        0.64,
+        0.8,
+        0.96
+      ],
+      "default": 0.8
+    },
+    "leak_rate": {
+      "field": "rc_leak_rate",
+      "values": [
+        0.096,
+        0.12,
+        0.144
+      ],
+      "default": 0.12
+    },
+    "ridge": {
+      "field": "rc_ridge",
+      "values": [
+        5e-06,
+        1e-05,
+        2e-05
+      ],
+      "default": 1e-05
+    },
+    "rho": {
+      "field": "rc_prediction_fraction_slow",
+      "values": [
+        0.15,
+        0.2,
+        0.25
+      ],
+      "default": 0.2
+    }
+  },
+  "unique_evaluations": 44,
+  "reported_design_rows": 60,
+  "canonical_default_cache": "one actual default evaluation per condition reused in five OFAT default rows",
+  "alpha_selection": "train-only 8-point logarithmic grid [0.01, 0.30]",
+  "threshold_selection": "validation windows only",
+  "workers": 6,
+  "batch3_started": false,
+  "batch4_started": false
+}

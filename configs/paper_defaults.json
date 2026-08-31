@@ -1,0 +1,29 @@
+{
+  "window": {
+    "length": 45,
+    "stride": 8,
+    "forecast_horizon": 1,
+    "prediction_fraction_slow": 0.2
+  },
+  "canonical_msrc": {
+    "reservoir_units": 60,
+    "spectral_radius": 0.8,
+    "leak_rate": 0.12,
+    "ridge": 1e-05,
+    "warmup": 5,
+    "reservoir_seed": 20260411,
+    "random_forest_trees": 80,
+    "random_forest_seed": 20260411,
+    "ema_alpha_min": 0.01,
+    "ema_alpha_max": 0.3,
+    "ema_alpha_count": 8
+  },
+  "full_suite_ablation": {
+    "reservoir_units": 120,
+    "random_forest_trees": 200,
+    "random_forest_seed": 0,
+    "ema_alpha_min": 0.008,
+    "ema_alpha_max": 0.25,
+    "ema_alpha_count": 17
+  }
+}

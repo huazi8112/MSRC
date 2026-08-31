@@ -1,0 +1,8 @@
+record_type,period_band_years,raw_fractional_power,regular_5yr_fractional_power,absolute_difference,relative_difference_REG5_minus_RAW,status,reason,similarity_metric,similarity_value,common_min_frequency_cycles_per_year,common_max_frequency_cycles_per_year
+period_band,10-20,,,,,EXCLUDED,"Excluded: full band frequency [0.05, 0.1] cycles/yr is outside common [9.76563e-05, 0.025]",,,9.765625e-05,0.025
+period_band,20-50,,,,,EXCLUDED,"Excluded: full band frequency [0.02, 0.05] cycles/yr is outside common [9.76563e-05, 0.025]",,,9.765625e-05,0.025
+period_band,50-100,0.06029383974722966,0.1206335723147163,0.06033973256748664,1.0007611527222247,INCLUDED,Full period band lies inside common resolvable frequency range,,,9.765625e-05,0.025
+period_band,100-200,0.052377457316447114,0.07089847848139336,0.018521021164946243,0.3536067253713447,INCLUDED,Full period band lies inside common resolvable frequency range,,,9.765625e-05,0.025
+period_band,200-500,0.09540067787452432,0.08587268581142458,0.009527992063099733,-0.09987342097958066,INCLUDED,Full period band lies inside common resolvable frequency range,,,9.765625e-05,0.025
+overall_shape_similarity,common_resolvable_range,,,,,INCLUDED,Each estimator normalized to unit integrated power over common frequency range before comparison,Spearman_log_fractional_spectral_density,0.9287356855245087,9.765625e-05,0.025
+overall_shape_similarity,common_resolvable_range,,,,,INCLUDED,Each estimator normalized to unit integrated power over common frequency range before comparison,Pearson_log_fractional_spectral_density,0.9194891757715824,9.765625e-05,0.025

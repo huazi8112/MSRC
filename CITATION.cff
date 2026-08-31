@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite the accompanying manuscript."
+title: "MSRC: Multi-Scale Reservoir Computing for Detection and Early Warning of Tipping Points"
+type: software
+authors:
+  - name: "MSRC Authors"
+version: 0.1.0
+date-released: 2026-06-30
+license: MIT
+repository-code: "https://github.com/huazi8112/MSRC"
+url: "https://github.com/huazi8112/MSRC"
+keywords:
+  - tipping points
+  - early warning
+  - reservoir computing
+  - multiscale decomposition
+  - time series

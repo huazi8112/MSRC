@@ -1,0 +1,1418 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 489.63 701.51">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22, .cls-23, .cls-24, .cls-25, .cls-26 {
+        fill: none;
+      }
+
+      .cls-1, .cls-6, .cls-7 {
+        stroke: #040000;
+      }
+
+      .cls-1, .cls-6, .cls-7, .cls-9, .cls-27, .cls-10, .cls-15, .cls-19, .cls-21, .cls-22 {
+        stroke-linecap: round;
+      }
+
+      .cls-1, .cls-9, .cls-10, .cls-15, .cls-19, .cls-21, .cls-22 {
+        stroke-miterlimit: 1.43;
+      }
+
+      .cls-1, .cls-15, .cls-21, .cls-22 {
+        stroke-width: 1.44px;
+      }
+
+      .cls-28 {
+        clip-path: url(#clippath-45);
+      }
+
+      .cls-29 {
+        clip-path: url(#clippath-20);
+      }
+
+      .cls-30 {
+        clip-path: url(#clippath-11);
+      }
+
+      .cls-31 {
+        clip-path: url(#clippath-16);
+      }
+
+      .cls-2 {
+        stroke: #4b4a4a;
+      }
+
+      .cls-2, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-27, .cls-11, .cls-13, .cls-16, .cls-17, .cls-18, .cls-20, .cls-23, .cls-24, .cls-25, .cls-26 {
+        stroke-linejoin: round;
+      }
+
+      .cls-2, .cls-11, .cls-24 {
+        stroke-width: 1.17px;
+      }
+
+      .cls-3 {
+        stroke: #231815;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4 {
+        stroke: #6e7c91;
+      }
+
+      .cls-4, .cls-8, .cls-26 {
+        stroke-width: 1.6px;
+      }
+
+      .cls-32 {
+        clip-path: url(#clippath-78);
+      }
+
+      .cls-5 {
+        stroke: #ececeb;
+        stroke-width: .75px;
+      }
+
+      .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40 {
+        fill: #231815;
+      }
+
+      .cls-33, .cls-34, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40, .cls-41, .cls-42, .cls-43 {
+        font-weight: 700;
+      }
+
+      .cls-33, .cls-34, .cls-37, .cls-38, .cls-39, .cls-40, .cls-41, .cls-42, .cls-43 {
+        font-family: TimesNewRomanPS-BoldMT, 'Times New Roman';
+      }
+
+      .cls-33, .cls-38 {
+        font-size: 16px;
+      }
+
+      .cls-33, .cls-44 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-45 {
+        clip-path: url(#clippath-33);
+      }
+
+      .cls-46 {
+        clip-path: url(#clippath-47);
+      }
+
+      .cls-6, .cls-17, .cls-18, .cls-20, .cls-25 {
+        stroke-width: 1.49px;
+      }
+
+      .cls-34 {
+        font-size: 14px;
+      }
+
+      .cls-7 {
+        stroke-width: 1.28px;
+      }
+
+      .cls-47 {
+        clip-path: url(#clippath-41);
+      }
+
+      .cls-48 {
+        clip-path: url(#clippath-32);
+      }
+
+      .cls-35, .cls-12, .cls-14, .cls-49, .cls-50, .cls-51, .cls-52 {
+        stroke-width: 0px;
+      }
+
+      .cls-8, .cls-20 {
+        stroke: rgba(141, 160, 180, .95);
+      }
+
+      .cls-36 {
+        font-family: TimesNewRomanPS-BoldItalicMT, 'Times New Roman';
+        font-style: italic;
+      }
+
+      .cls-36, .cls-39 {
+        font-size: 12px;
+      }
+
+      .cls-53 {
+        clip-path: url(#clippath-2);
+      }
+
+      .cls-54 {
+        clip-path: url(#clippath-13);
+      }
+
+      .cls-55 {
+        clip-path: url(#clippath-37);
+      }
+
+      .cls-56 {
+        clip-path: url(#clippath-46);
+      }
+
+      .cls-57 {
+        clip-path: url(#clippath-25);
+      }
+
+      .cls-9, .cls-10, .cls-19 {
+        stroke-width: .12px;
+      }
+
+      .cls-9, .cls-22 {
+        stroke: #bb7d96;
+      }
+
+      .cls-27 {
+        fill: rgba(110, 124, 145, .9);
+        stroke: rgba(110, 124, 145, .9);
+        stroke-width: .71px;
+      }
+
+      .cls-10, .cls-15 {
+        stroke: #b3c3d1;
+      }
+
+      .cls-11 {
+        stroke: #ac5b46;
+        stroke-dasharray: 0 0 10.95 4.69;
+      }
+
+      .cls-58 {
+        clip-path: url(#clippath-15);
+      }
+
+      .cls-59 {
+        clip-path: url(#clippath-6);
+      }
+
+      .cls-60 {
+        clip-path: url(#clippath-40);
+      }
+
+      .cls-61 {
+        clip-path: url(#clippath-26);
+      }
+
+      .cls-62 {
+        clip-path: url(#clippath-7);
+      }
+
+      .cls-63 {
+        clip-path: url(#clippath-21);
+      }
+
+      .cls-13 {
+        stroke: rgba(182, 197, 211, .85);
+      }
+
+      .cls-13, .cls-23 {
+        stroke-width: 1.39px;
+      }
+
+      .cls-64 {
+        clip-path: url(#clippath-34);
+      }
+
+      .cls-65 {
+        clip-path: url(#clippath-57);
+      }
+
+      .cls-66 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-67 {
+        clip-path: url(#clippath-4);
+      }
+
+      .cls-68 {
+        clip-path: url(#clippath-38);
+      }
+
+      .cls-14 {
+        clip-rule: evenodd;
+      }
+
+      .cls-37 {
+        font-size: 13px;
+      }
+
+      .cls-69 {
+        clip-path: url(#clippath-36);
+      }
+
+      .cls-70 {
+        clip-path: url(#clippath-27);
+      }
+
+      .cls-71 {
+        clip-path: url(#clippath-44);
+      }
+
+      .cls-72 {
+        clip-path: url(#clippath-12);
+      }
+
+      .cls-49 {
+        fill: #fff;
+      }
+
+      .cls-16 {
+        stroke: #666767;
+        stroke-dasharray: 0 0 4.55 4.55;
+        stroke-width: .85px;
+      }
+
+      .cls-73 {
+        clip-path: url(#clippath-80);
+      }
+
+      .cls-17 {
+        stroke: rgba(120, 138, 159, .95);
+      }
+
+      .cls-74 {
+        clip-path: url(#clippath-24);
+      }
+
+      .cls-18, .cls-26 {
+        stroke: rgba(187, 137, 157, .95);
+      }
+
+      .cls-75 {
+        clip-path: url(#clippath-30);
+      }
+
+      .cls-76 {
+        clip-path: url(#clippath-79);
+      }
+
+      .cls-77 {
+        clip-path: url(#clippath-22);
+      }
+
+      .cls-78 {
+        clip-path: url(#clippath-9);
+      }
+
+      .cls-79 {
+        clip-path: url(#clippath-52);
+      }
+
+      .cls-40, .cls-43 {
+        font-size: 10px;
+      }
+
+      .cls-19, .cls-21 {
+        stroke: #7f8080;
+      }
+
+      .cls-50 {
+        fill: #b3c3d1;
+      }
+
+      .cls-50, .cls-51, .cls-52 {
+        fill-rule: evenodd;
+      }
+
+      .cls-80 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-81 {
+        clip-path: url(#clippath-50);
+      }
+
+      .cls-82 {
+        clip-path: url(#clippath-48);
+      }
+
+      .cls-83 {
+        clip-path: url(#clippath-39);
+      }
+
+      .cls-84 {
+        clip-path: url(#clippath-19);
+      }
+
+      .cls-85 {
+        clip-path: url(#clippath-31);
+      }
+
+      .cls-86 {
+        clip-path: url(#clippath-54);
+      }
+
+      .cls-87 {
+        clip-path: url(#clippath-3);
+      }
+
+      .cls-41 {
+        font-size: 11px;
+      }
+
+      .cls-41, .cls-42, .cls-43 {
+        fill: #040000;
+      }
+
+      .cls-88 {
+        clip-path: url(#clippath-43);
+      }
+
+      .cls-89 {
+        clip-path: url(#clippath-8);
+      }
+
+      .cls-51 {
+        fill: #bb7d96;
+      }
+
+      .cls-23 {
+        stroke: rgba(182, 197, 211, .72);
+      }
+
+      .cls-90 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-42 {
+        font-size: 9px;
+      }
+
+      .cls-91 {
+        clip-path: url(#clippath-55);
+      }
+
+      .cls-92 {
+        clip-path: url(#clippath-29);
+      }
+
+      .cls-93 {
+        clip-path: url(#clippath-18);
+      }
+
+      .cls-94 {
+        clip-path: url(#clippath-14);
+      }
+
+      .cls-95 {
+        clip-path: url(#clippath-17);
+      }
+
+      .cls-24 {
+        stroke: #788a9f;
+        stroke-dasharray: 0 0 0 0 1.56 4.69 6.26 4.69;
+      }
+
+      .cls-96 {
+        clip-path: url(#clippath-5);
+      }
+
+      .cls-25 {
+        stroke: rgba(47, 92, 79, .95);
+      }
+
+      .cls-97 {
+        clip-path: url(#clippath-42);
+      }
+
+      .cls-98 {
+        clip-path: url(#clippath-10);
+      }
+
+      .cls-99 {
+        clip-path: url(#clippath-23);
+      }
+
+      .cls-100 {
+        clip-path: url(#clippath-53);
+      }
+
+      .cls-101 {
+        clip-path: url(#clippath-49);
+      }
+
+      .cls-102 {
+        clip-path: url(#clippath-51);
+      }
+
+      .cls-52 {
+        fill: #7f8080;
+      }
+
+      .cls-103 {
+        clip-path: url(#clippath-28);
+      }
+
+      .cls-104 {
+        clip-path: url(#clippath-35);
+      }
+    </style>
+    <clipPath id="clippath">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-2">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-3">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-4">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-5">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-6">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-7">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-8">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-9">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-10">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-11">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-12">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-13">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-14">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-15">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-16">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-17">
+      <polygon class="cls-14" points="22.03 122.08 158.84 122.08 158.84 29.93 22.03 29.93 22.03 122.08 22.03 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-18">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-19">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-20">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-21">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-22">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-23">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-24">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-25">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-26">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-27">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-28">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-29">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-30">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-31">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-32">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-33">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-34">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-35">
+      <polygon class="cls-14" points="181.74 122.08 318.55 122.08 318.55 29.93 181.74 29.93 181.74 122.08 181.74 122.08"/>
+    </clipPath>
+    <clipPath id="clippath-36">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-37">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-38">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-39">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-40">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-41">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-42">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-43">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-44">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-45">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-46">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-47">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-48">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-49">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-50">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-51">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-52">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-53">
+      <polygon class="cls-14" points="338.66 120.97 475.47 120.97 475.47 28.82 338.66 28.82 338.66 120.97 338.66 120.97"/>
+    </clipPath>
+    <clipPath id="clippath-54">
+      <rect class="cls-12" x="30.54" y="425.96" width="436.82" height="75.36"/>
+    </clipPath>
+    <clipPath id="clippath-55">
+      <rect class="cls-12" x="30.54" y="210.23" width="436.18" height="190.48"/>
+    </clipPath>
+    <clipPath id="clippath-57">
+      <rect class="cls-12" x="38.71" y="217.31" width="128.25" height="54.12"/>
+    </clipPath>
+    <clipPath id="clippath-78">
+      <rect class="cls-12" x="30.54" y="210.23" width="436.18" height="190.48"/>
+    </clipPath>
+    <clipPath id="clippath-79">
+      <rect class="cls-12" x="30.54" y="509.56" width="436.18" height="75.36"/>
+    </clipPath>
+    <clipPath id="clippath-80">
+      <rect class="cls-12" x="30.54" y="590.4" width="436.33" height="75.36"/>
+    </clipPath>
+  </defs>
+  <text class="cls-37" transform="translate(181.07 201.24)"><tspan x="0" y="0">2D bistable sigma 0.40 MSRC</tspan></text>
+  <line class="cls-1" x1="22.49" y1="29.93" x2="158.37" y2="29.93"/>
+  <line class="cls-1" x1="157.91" y1="29.47" x2="157.91" y2="122.54"/>
+  <text class="cls-42" transform="translate(29.67 133.22)"><tspan x="0" y="0">0.10</tspan></text>
+  <text class="cls-42" transform="translate(47.71 133.22)"><tspan x="0" y="0">0.14</tspan></text>
+  <text class="cls-42" transform="translate(65.68 133.22)"><tspan x="0" y="0">0.18</tspan></text>
+  <text class="cls-42" transform="translate(83.72 133.22)"><tspan x="0" y="0">0.22</tspan></text>
+  <text class="cls-42" transform="translate(101.68 133.22)"><tspan x="0" y="0">0.26</tspan></text>
+  <text class="cls-42" transform="translate(119.65 133.22)"><tspan x="0" y="0">0.30</tspan></text>
+  <text class="cls-42" transform="translate(137.69 133.22)"><tspan x="0" y="0">0.34</tspan></text>
+  <path class="cls-1" d="m22.49,122.08h135.88m-121.99,0v2.76m18.04-2.76v2.76m17.96-2.76v2.76m18.04-2.76v2.76m17.96-2.76v2.76m17.96-2.76v2.76m18.04-2.76v2.76"/>
+  <text class="cls-43" transform="translate(2.76 114.71)"><tspan x="0" y="0">0.0</tspan></text>
+  <text class="cls-43" transform="translate(2.76 94.21)"><tspan x="0" y="0">0.2</tspan></text>
+  <text class="cls-43" transform="translate(2.76 73.78)"><tspan x="0" y="0">0.4</tspan></text>
+  <text class="cls-43" transform="translate(2.76 53.28)"><tspan x="0" y="0">0.6</tspan></text>
+  <text class="cls-43" transform="translate(2.76 32.78)"><tspan x="0" y="0">0.8</tspan></text>
+  <path class="cls-1" d="m22.95,122.54V29.47m0,82.4h-2.76m2.76-20.5h-2.76m2.76-20.43h-2.76m2.76-20.5h-2.76m2.76-20.5h-2.76"/>
+  <g class="cls-80">
+    <polyline class="cls-21" points="36.39 111.87 36.39 111.87 36.39 111.87 54.43 111.87 54.43 111.87 99.41 99.05 99.41 99.05 135.42 99.05 135.42 99.05 144.4 111.87"/>
+    <g class="cls-66">
+      <polygon class="cls-52" points="36.39 110.03 38.23 113.71 34.54 113.71 36.39 110.03 36.39 110.03"/>
+      <polygon class="cls-19" points="36.39 110.03 38.23 113.71 34.54 113.71 36.39 110.03 36.39 110.03"/>
+      <g class="cls-53">
+        <polygon class="cls-52" points="54.43 110.03 56.27 113.71 52.58 113.71 54.43 110.03 54.43 110.03"/>
+        <polygon class="cls-19" points="54.43 110.03 56.27 113.71 52.58 113.71 54.43 110.03 54.43 110.03"/>
+        <g class="cls-87">
+          <polygon class="cls-52" points="99.41 97.2 101.26 100.89 97.57 100.89 99.41 97.2 99.41 97.2"/>
+          <polygon class="cls-19" points="99.41 97.2 101.26 100.89 97.57 100.89 99.41 97.2 99.41 97.2"/>
+          <g class="cls-67">
+            <polygon class="cls-52" points="135.42 97.2 137.26 100.89 133.58 100.89 135.42 97.2 135.42 97.2"/>
+            <polygon class="cls-19" points="135.42 97.2 137.26 100.89 133.58 100.89 135.42 97.2 135.42 97.2"/>
+            <g class="cls-96">
+              <polygon class="cls-52" points="144.4 110.03 146.25 113.71 142.56 113.71 144.4 110.03 144.4 110.03"/>
+              <polygon class="cls-19" points="144.4 110.03 146.25 113.71 142.56 113.71 144.4 110.03 144.4 110.03"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="cls-59">
+    <polyline class="cls-15" points="36.39 35.08 36.39 35.08 36.39 35.08 54.43 60.65 54.43 60.65 99.41 111.87 99.41 111.87 135.42 99.05 135.42 99.05 144.4 111.87"/>
+    <g class="cls-62">
+      <polygon class="cls-50" points="34.54 33.24 38.23 33.24 38.23 36.92 34.54 36.92 34.54 33.24 34.54 33.24"/>
+      <polygon class="cls-10" points="34.54 33.24 38.23 33.24 38.23 36.92 34.54 36.92 34.54 33.24 34.54 33.24"/>
+      <g class="cls-89">
+        <polygon class="cls-50" points="52.58 58.81 56.27 58.81 56.27 62.49 52.58 62.49 52.58 58.81 52.58 58.81"/>
+        <polygon class="cls-10" points="52.58 58.81 56.27 58.81 56.27 62.49 52.58 62.49 52.58 58.81 52.58 58.81"/>
+        <g class="cls-78">
+          <polygon class="cls-50" points="97.57 110.03 101.26 110.03 101.26 113.71 97.57 113.71 97.57 110.03 97.57 110.03"/>
+          <polygon class="cls-10" points="97.57 110.03 101.26 110.03 101.26 113.71 97.57 113.71 97.57 110.03 97.57 110.03"/>
+          <g class="cls-98">
+            <polygon class="cls-50" points="133.58 97.2 137.26 97.2 137.26 100.89 133.58 100.89 133.58 97.2 133.58 97.2"/>
+            <polygon class="cls-10" points="133.58 97.2 137.26 97.2 137.26 100.89 133.58 100.89 133.58 97.2 133.58 97.2"/>
+            <g class="cls-30">
+              <polygon class="cls-50" points="142.56 110.03 146.25 110.03 146.25 113.71 142.56 113.71 142.56 110.03 142.56 110.03"/>
+              <polygon class="cls-10" points="142.56 110.03 146.25 110.03 146.25 113.71 142.56 113.71 142.56 110.03 142.56 110.03"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="cls-72">
+    <polyline class="cls-22" points="36.39 47.9 36.39 47.9 36.39 47.9 54.43 60.65 54.43 60.65 99.41 86.3 99.41 86.3 135.42 99.05 135.42 99.05 144.4 86.3"/>
+    <g class="cls-54">
+      <path class="cls-51" d="m38.23,47.9c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+      <path class="cls-9" d="m38.23,47.9c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+      <g class="cls-94">
+        <path class="cls-51" d="m56.27,60.65c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+        <path class="cls-9" d="m56.27,60.65c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+        <g class="cls-58">
+          <path class="cls-51" d="m101.26,86.3c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+          <path class="cls-9" d="m101.26,86.3c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+          <g class="cls-31">
+            <path class="cls-51" d="m137.26,99.05c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+            <path class="cls-9" d="m137.26,99.05c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+            <g class="cls-95">
+              <path class="cls-51" d="m146.25,86.3c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+              <path class="cls-9" d="m146.25,86.3c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g>
+    <text class="cls-41" transform="translate(83.13 169.71) scale(1.05 1)"><tspan x="0" y="0">MSRC</tspan></text>
+    <g>
+      <line class="cls-22" x1="58.71" y1="166.94" x2="70.5" y2="166.94"/>
+      <path class="cls-51" d="m66.82,166.94c0,1.22-.99,2.21-2.21,2.21s-2.21-.99-2.21-2.21.99-2.21,2.21-2.21,2.21.99,2.21,2.21h0Z"/>
+      <path class="cls-9" d="m66.82,166.94c0,1.22-.99,2.21-2.21,2.21s-2.21-.99-2.21-2.21.99-2.21,2.21-2.21,2.21.99,2.21,2.21h0Z"/>
+    </g>
+  </g>
+  <g>
+    <text class="cls-41" transform="translate(238.61 169.99)"><tspan x="0" y="0">EWSNet</tspan></text>
+    <g>
+      <line class="cls-15" x1="214.27" y1="167.22" x2="226.06" y2="167.22"/>
+      <polygon class="cls-50" points="217.95 165.01 222.37 165.01 222.37 169.43 217.95 169.43 217.95 165.01 217.95 165.01"/>
+      <polygon class="cls-10" points="217.95 165.01 222.37 165.01 222.37 169.43 217.95 169.43 217.95 165.01 217.95 165.01"/>
+    </g>
+  </g>
+  <g>
+    <text class="cls-41" transform="translate(405.22 170.27)"><tspan x="0" y="0">PELT</tspan></text>
+    <g>
+      <line class="cls-21" x1="381.87" y1="167.5" x2="393.66" y2="167.5"/>
+      <polygon class="cls-52" points="387.77 165.29 389.98 169.71 385.56 169.71 387.77 165.29 387.77 165.29"/>
+      <polygon class="cls-19" points="387.77 165.29 389.98 169.71 385.56 169.71 387.77 165.29 387.77 165.29"/>
+    </g>
+  </g>
+  <line class="cls-1" x1="182.21" y1="29.93" x2="318.09" y2="29.93"/>
+  <line class="cls-1" x1="317.63" y1="29.47" x2="317.63" y2="122.54"/>
+  <text class="cls-42" transform="translate(189.39 133.22)"><tspan x="0" y="0">0.10</tspan></text>
+  <text class="cls-42" transform="translate(207.43 133.22)"><tspan x="0" y="0">0.14</tspan></text>
+  <text class="cls-42" transform="translate(225.39 133.22)"><tspan x="0" y="0">0.18</tspan></text>
+  <text class="cls-42" transform="translate(243.43 133.22)"><tspan x="0" y="0">0.22</tspan></text>
+  <text class="cls-42" transform="translate(261.4 133.22)"><tspan x="0" y="0">0.26</tspan></text>
+  <text class="cls-42" transform="translate(279.36 133.22)"><tspan x="0" y="0">0.30</tspan></text>
+  <text class="cls-42" transform="translate(297.4 133.22)"><tspan x="0" y="0">0.34</tspan></text>
+  <path class="cls-1" d="m182.21,122.08h135.88m-121.99,0v2.76m18.04-2.76v2.76m17.96-2.76v2.76m18.04-2.76v2.76m17.96-2.76v2.76m17.96-2.76v2.76m18.04-2.76v2.76"/>
+  <text class="cls-43" transform="translate(164.55 108.65)"><tspan x="0" y="0">0.3</tspan></text>
+  <text class="cls-43" transform="translate(164.55 83.53)"><tspan x="0" y="0">0.6</tspan></text>
+  <text class="cls-43" transform="translate(164.55 58.42)"><tspan x="0" y="0">0.9</tspan></text>
+  <text class="cls-43" transform="translate(164.55 33.23)"><tspan x="0" y="0">1.2</tspan></text>
+  <path class="cls-1" d="m182.67,122.54V29.47m0,75.87h-2.76m2.76-25.11h-2.76m2.76-25.11h-2.76m2.76-25.19h-2.76"/>
+  <g class="cls-93">
+    <polyline class="cls-21" points="196.1 46.75 196.1 46.75 196.1 46.75 214.14 46.75 214.14 46.75 259.13 57.19 259.13 57.19 295.14 57.19 295.14 57.19 304.12 46.75"/>
+    <g class="cls-84">
+      <polygon class="cls-52" points="196.1 44.91 197.94 48.59 194.26 48.59 196.1 44.91 196.1 44.91"/>
+      <polygon class="cls-19" points="196.1 44.91 197.94 48.59 194.26 48.59 196.1 44.91 196.1 44.91"/>
+      <g class="cls-29">
+        <polygon class="cls-52" points="214.14 44.91 215.98 48.59 212.3 48.59 214.14 44.91 214.14 44.91"/>
+        <polygon class="cls-19" points="214.14 44.91 215.98 48.59 212.3 48.59 214.14 44.91 214.14 44.91"/>
+        <g class="cls-63">
+          <polygon class="cls-52" points="259.13 55.35 260.97 59.04 257.29 59.04 259.13 55.35 259.13 55.35"/>
+          <polygon class="cls-19" points="259.13 55.35 260.97 59.04 257.29 59.04 259.13 55.35 259.13 55.35"/>
+          <g class="cls-77">
+            <polygon class="cls-52" points="295.14 55.35 296.98 59.04 293.29 59.04 295.14 55.35 295.14 55.35"/>
+            <polygon class="cls-19" points="295.14 55.35 296.98 59.04 293.29 59.04 295.14 55.35 295.14 55.35"/>
+            <g class="cls-99">
+              <polygon class="cls-52" points="304.12 44.91 305.96 48.59 302.28 48.59 304.12 44.91 304.12 44.91"/>
+              <polygon class="cls-19" points="304.12 44.91 305.96 48.59 302.28 48.59 304.12 44.91 304.12 44.91"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="cls-74">
+    <polyline class="cls-15" points="196.1 109.57 196.1 109.57 196.1 109.57 214.14 88.6 214.14 88.6 259.13 46.75 259.13 46.75 295.14 57.19 295.14 57.19 304.12 46.75"/>
+    <g class="cls-57">
+      <polygon class="cls-50" points="194.26 107.72 197.94 107.72 197.94 111.41 194.26 111.41 194.26 107.72 194.26 107.72"/>
+      <polygon class="cls-10" points="194.26 107.72 197.94 107.72 197.94 111.41 194.26 111.41 194.26 107.72 194.26 107.72"/>
+      <g class="cls-61">
+        <polygon class="cls-50" points="212.3 86.76 215.98 86.76 215.98 90.44 212.3 90.44 212.3 86.76 212.3 86.76"/>
+        <polygon class="cls-10" points="212.3 86.76 215.98 86.76 215.98 90.44 212.3 90.44 212.3 86.76 212.3 86.76"/>
+        <g class="cls-70">
+          <polygon class="cls-50" points="257.29 44.91 260.97 44.91 260.97 48.59 257.29 48.59 257.29 44.91 257.29 44.91"/>
+          <polygon class="cls-10" points="257.29 44.91 260.97 44.91 260.97 48.59 257.29 48.59 257.29 44.91 257.29 44.91"/>
+          <g class="cls-103">
+            <polygon class="cls-50" points="293.29 55.35 296.98 55.35 296.98 59.04 293.29 59.04 293.29 55.35 293.29 55.35"/>
+            <polygon class="cls-10" points="293.29 55.35 296.98 55.35 296.98 59.04 293.29 59.04 293.29 55.35 293.29 55.35"/>
+            <g class="cls-92">
+              <polygon class="cls-50" points="302.28 44.91 305.96 44.91 305.96 48.59 302.28 48.59 302.28 44.91 302.28 44.91"/>
+              <polygon class="cls-10" points="302.28 44.91 305.96 44.91 305.96 48.59 302.28 48.59 302.28 44.91 302.28 44.91"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="cls-75">
+    <polyline class="cls-22" points="196.1 99.05 196.1 99.05 196.1 99.05 214.14 88.6 214.14 88.6 259.13 67.64 259.13 67.64 295.14 57.19 295.14 57.19 304.12 67.64"/>
+    <g class="cls-85">
+      <path class="cls-51" d="m197.94,99.05c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+      <path class="cls-9" d="m197.94,99.05c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+      <g class="cls-48">
+        <path class="cls-51" d="m215.98,88.6c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+        <path class="cls-9" d="m215.98,88.6c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+        <g class="cls-45">
+          <path class="cls-51" d="m260.97,67.64c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+          <path class="cls-9" d="m260.97,67.64c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+          <g class="cls-64">
+            <path class="cls-51" d="m296.98,57.19c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+            <path class="cls-9" d="m296.98,57.19c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+            <g class="cls-104">
+              <path class="cls-51" d="m305.96,67.64c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+              <path class="cls-9" d="m305.96,67.64c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <line class="cls-1" x1="339.12" y1="28.82" x2="475.01" y2="28.82"/>
+  <line class="cls-1" x1="474.55" y1="28.36" x2="474.55" y2="121.43"/>
+  <text class="cls-42" transform="translate(346.3 132.1)"><tspan x="0" y="0">0.10</tspan></text>
+  <text class="cls-42" transform="translate(364.35 132.1)"><tspan x="0" y="0">0.14</tspan></text>
+  <text class="cls-42" transform="translate(382.31 132.1)"><tspan x="0" y="0">0.18</tspan></text>
+  <text class="cls-42" transform="translate(400.35 132.1)"><tspan x="0" y="0">0.22</tspan></text>
+  <text class="cls-42" transform="translate(418.32 132.1)"><tspan x="0" y="0">0.26</tspan></text>
+  <text class="cls-42" transform="translate(436.28 132.1)"><tspan x="0" y="0">0.30</tspan></text>
+  <text class="cls-42" transform="translate(454.32 132.1)"><tspan x="0" y="0">0.34</tspan></text>
+  <path class="cls-1" d="m339.12,120.97h135.88m-121.99,0v2.76m18.04-2.76v2.76m17.96-2.76v2.76m18.04-2.76v2.76m17.96-2.76v2.76m17.96-2.76v2.76m18.04-2.76v2.76"/>
+  <text class="cls-43" transform="translate(327.69 123.33)"><tspan x="0" y="0">0</tspan></text>
+  <text class="cls-43" transform="translate(323.85 104.9)"><tspan x="0" y="0">10</tspan></text>
+  <text class="cls-43" transform="translate(323.85 86.47)"><tspan x="0" y="0">20</tspan></text>
+  <text class="cls-43" transform="translate(323.85 68.04)"><tspan x="0" y="0">30</tspan></text>
+  <text class="cls-43" transform="translate(323.85 49.61)"><tspan x="0" y="0">40</tspan></text>
+  <text class="cls-43" transform="translate(323.85 31.18)"><tspan x="0" y="0">50</tspan></text>
+  <path class="cls-1" d="m339.59,121.43V28.36m0,92.61h-2.76m2.76-18.43h-2.76m2.76-18.43h-2.76m2.76-18.43h-2.76m2.76-18.43h-2.76m2.76-18.43h-2.76"/>
+  <g class="cls-69">
+    <polyline class="cls-21" points="353.02 95.78 353.02 95.78 353.02 95.78 371.06 95.78 371.06 95.78 416.05 98.16 416.05 98.16 452.05 97.4 452.05 97.4 461.04 95.09"/>
+    <g class="cls-55">
+      <polygon class="cls-52" points="353.02 93.94 354.86 97.63 351.18 97.63 353.02 93.94 353.02 93.94"/>
+      <polygon class="cls-19" points="353.02 93.94 354.86 97.63 351.18 97.63 353.02 93.94 353.02 93.94"/>
+      <g class="cls-68">
+        <polygon class="cls-52" points="371.06 93.94 372.9 97.63 369.22 97.63 371.06 93.94 371.06 93.94"/>
+        <polygon class="cls-19" points="371.06 93.94 372.9 97.63 369.22 97.63 371.06 93.94 371.06 93.94"/>
+        <g class="cls-83">
+          <polygon class="cls-52" points="416.05 96.32 417.89 100.01 414.21 100.01 416.05 96.32 416.05 96.32"/>
+          <polygon class="cls-19" points="416.05 96.32 417.89 100.01 414.21 100.01 416.05 96.32 416.05 96.32"/>
+          <g class="cls-60">
+            <polygon class="cls-52" points="452.05 95.55 453.9 99.24 450.21 99.24 452.05 95.55 452.05 95.55"/>
+            <polygon class="cls-19" points="452.05 95.55 453.9 99.24 450.21 99.24 452.05 95.55 452.05 95.55"/>
+            <g class="cls-47">
+              <polygon class="cls-52" points="461.04 93.25 462.88 96.93 459.19 96.93 461.04 93.25 461.04 93.25"/>
+              <polygon class="cls-19" points="461.04 93.25 462.88 96.93 459.19 96.93 461.04 93.25 461.04 93.25"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="cls-97">
+    <polyline class="cls-15" points="353.02 106.23 353.02 106.23 353.02 106.23 371.06 92.86 371.06 92.86 416.05 45.64 416.05 45.64 452.05 71.29 452.05 71.29 461.04 51.09"/>
+    <g class="cls-88">
+      <polygon class="cls-50" points="351.18 104.38 354.86 104.38 354.86 108.07 351.18 108.07 351.18 104.38 351.18 104.38"/>
+      <polygon class="cls-10" points="351.18 104.38 354.86 104.38 354.86 108.07 351.18 108.07 351.18 104.38 351.18 104.38"/>
+      <g class="cls-71">
+        <polygon class="cls-50" points="369.22 91.02 372.9 91.02 372.9 94.71 369.22 94.71 369.22 91.02 369.22 91.02"/>
+        <polygon class="cls-10" points="369.22 91.02 372.9 91.02 372.9 94.71 369.22 94.71 369.22 91.02 369.22 91.02"/>
+        <g class="cls-28">
+          <polygon class="cls-50" points="414.21 43.8 417.89 43.8 417.89 47.48 414.21 47.48 414.21 43.8 414.21 43.8"/>
+          <polygon class="cls-10" points="414.21 43.8 417.89 43.8 417.89 47.48 414.21 47.48 414.21 43.8 414.21 43.8"/>
+          <g class="cls-56">
+            <polygon class="cls-50" points="450.21 69.44 453.9 69.44 453.9 73.13 450.21 73.13 450.21 69.44 450.21 69.44"/>
+            <polygon class="cls-10" points="450.21 69.44 453.9 69.44 453.9 73.13 450.21 73.13 450.21 69.44 450.21 69.44"/>
+            <g class="cls-46">
+              <polygon class="cls-50" points="459.19 49.25 462.88 49.25 462.88 52.93 459.19 52.93 459.19 49.25 459.19 49.25"/>
+              <polygon class="cls-10" points="459.19 49.25 462.88 49.25 462.88 52.93 459.19 52.93 459.19 49.25 459.19 49.25"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g class="cls-82">
+    <polyline class="cls-22" points="353.02 96.55 353.02 96.55 353.02 96.55 371.06 89.64 371.06 89.64 416.05 102.54 416.05 102.54 452.05 100.24 452.05 100.24 461.04 104.38"/>
+    <g class="cls-101">
+      <path class="cls-51" d="m354.86,96.55c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+      <path class="cls-9" d="m354.86,96.55c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+      <g class="cls-81">
+        <path class="cls-51" d="m372.9,89.64c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+        <path class="cls-9" d="m372.9,89.64c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+        <g class="cls-102">
+          <path class="cls-51" d="m417.89,102.54c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+          <path class="cls-9" d="m417.89,102.54c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+          <g class="cls-79">
+            <path class="cls-51" d="m453.9,100.24c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+            <path class="cls-9" d="m453.9,100.24c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+            <g class="cls-100">
+              <path class="cls-51" d="m462.88,104.38c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+              <path class="cls-9" d="m462.88,104.38c0,1.02-.82,1.84-1.84,1.84s-1.84-.83-1.84-1.84.82-1.84,1.84-1.84,1.84.83,1.84,1.84h0Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <text class="cls-39" transform="translate(31.13 149.59)"><tspan x="0" y="0">Colo</tspan><tspan class="cls-90" x="24" y="0">r</tspan><tspan x="29.11" y="0">ed noise intensity</tspan></text>
+  <text class="cls-39" transform="translate(191.73 149.59)"><tspan x="0" y="0">Colo</tspan><tspan class="cls-90" x="24" y="0">r</tspan><tspan x="29.11" y="0">ed noise intensity</tspan></text>
+  <text class="cls-39" transform="translate(352.32 149.59)"><tspan x="0" y="0">Colo</tspan><tspan class="cls-90" x="24" y="0">r</tspan><tspan x="29.11" y="0">ed noise intensity</tspan></text>
+  <g>
+    <text class="cls-39" transform="translate(45.86 15.33)"><tspan class="cls-44" x="0" y="0">W</tspan><tspan x="11.34" y="0">arning hit rate</tspan></text>
+    <g>
+      <line class="cls-3" x1="134.61" y1="6.23" x2="134.61" y2="16.65"/>
+      <polygon class="cls-35" points="132.38 7.92 134.61 6.97 136.83 7.92 134.61 2.65 132.38 7.92"/>
+    </g>
+  </g>
+  <g>
+    <text class="cls-39" transform="translate(204.87 15.86)"><tspan x="0" y="0">False alarm rate</tspan></text>
+    <g>
+      <line class="cls-3" x1="293.41" y1="16.21" x2="293.41" y2="5.8"/>
+      <polygon class="cls-35" points="295.63 14.53 293.41 15.47 291.18 14.53 293.41 19.8 295.63 14.53"/>
+    </g>
+  </g>
+  <g>
+    <text class="cls-39" transform="translate(358.3 14.49)"><tspan x="0" y="0">First alarm MAE</tspan></text>
+    <g>
+      <line class="cls-3" x1="453.53" y1="14.75" x2="453.53" y2="4.33"/>
+      <polygon class="cls-35" points="455.76 13.06 453.53 14.01 451.31 13.06 453.53 18.33 455.76 13.06"/>
+    </g>
+  </g>
+  <g class="cls-86">
+    <rect class="cls-49" x="30.54" y="425.96" width="436.82" height="75.36"/>
+    <line class="cls-5" x1="30.54" y1="497.88" x2="467.36" y2="497.88"/>
+    <line class="cls-5" x1="30.54" y1="475.97" x2="467.36" y2="475.97"/>
+    <line class="cls-5" x1="30.54" y1="454.05" x2="467.36" y2="454.05"/>
+    <line class="cls-5" x1="30.54" y1="432.12" x2="467.36" y2="432.12"/>
+    <polyline class="cls-4" points="50.4 496.52 53.76 495.83 57.13 496.52 60.5 496.52 63.86 497.43 67.22 497.43 70.59 497.88 73.96 497.88 77.32 497.88 80.69 497.88 84.06 497.88 87.41 496.06 90.78 495.15 94.15 495.15 97.51 496.97 100.88 496.97 104.25 496.52 107.61 496.06 110.97 496.52 114.34 496.97 117.71 497.43 121.07 497.43 124.44 493.32 127.8 491.04 131.16 491.49 134.53 495.6 137.9 497.88 141.26 497.88 144.63 497.88 147.99 497.43 151.36 497.43 154.72 497.43 158.09 497.88 161.46 497.88 164.82 497.88 168.19 497.88 171.55 497.88 174.91 497.88 178.28 497.88 181.65 497.88 185.01 497.88 188.38 497.88 191.74 493.78 195.11 493.32 198.47 493.32 201.84 497.43 205.21 497.88 208.57 497.88 211.93 497.88 215.3 497.88 218.66 496.97 222.03 495.6 225.4 494.23 228.76 486.02 232.12 485.11 235.49 483.28 238.86 490.13 242.22 476.88 245.59 468.66 248.96 451.77 252.32 444.91 255.68 432.12 259.05 429.38 262.42 440.8 265.78 455.87 269.15 475.05 272.52 484.19 275.87 491.49 279.24 492.86 282.61 494.23 285.97 491.49 289.34 486.02 292.71 482.82 296.07 475.51 299.43 472.77 302.8 470.95 306.17 482.82 309.53 491.95 312.9 495.6 316.26 494.69 319.62 494.69 322.99 496.52 326.36 497.43 329.72 497.88 333.09 497.88 336.45 497.88 339.82 497.88 343.18 497.88 346.55 497.43 349.92 497.43 353.28 496.52 356.64 496.97 360.01 496.97 363.37 497.88 366.74 496.97 370.11 496.97 373.47 496.97 376.83 497.88 380.2 497.88 383.57 497.88 386.93 497.88 390.3 497.43 393.67 497.43 397.03 497.43 400.39 497.88 403.76 497.88 407.12 496.52 410.49 496.06 413.86 495.6 417.22 496.97 420.58 496.52 423.95 496.06 427.32 496.06 430.68 494.69 434.05 495.6 437.42 495.6 440.78 497.88 444.14 497.88 447.51 497.88"/>
+    <ellipse class="cls-27" cx="50.4" cy="496.52" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="53.76" cy="495.83" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="57.13" cy="496.52" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="60.5" cy="496.52" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="63.86" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="67.22" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="70.59" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="73.96" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="77.32" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="80.69" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="84.06" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="87.41" cy="496.06" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="90.78" cy="495.15" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="94.15" cy="495.15" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="97.51" cy="496.97" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="100.88" cy="496.97" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="104.25" cy="496.52" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="107.61" cy="496.06" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="110.97" cy="496.52" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="114.34" cy="496.97" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="117.71" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="121.07" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="124.44" cy="493.32" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="127.8" cy="491.04" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="131.16" cy="491.49" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="134.53" cy="495.6" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="137.9" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="141.26" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="144.63" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="147.99" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="151.36" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="154.72" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="158.09" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="161.46" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="164.82" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="168.19" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="171.55" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="174.91" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="178.28" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="181.65" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="185.01" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="188.38" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="191.74" cy="493.78" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="195.11" cy="493.32" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="198.47" cy="493.32" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="201.84" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="205.21" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="208.57" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="211.93" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="215.3" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="218.66" cy="496.97" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="222.03" cy="495.6" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="225.4" cy="494.23" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="228.76" cy="486.02" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="232.12" cy="485.11" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="235.49" cy="483.28" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="238.86" cy="490.13" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="242.22" cy="476.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="245.59" cy="468.66" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="248.96" cy="451.77" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="252.32" cy="444.91" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="255.68" cy="432.12" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="259.05" cy="429.38" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="262.42" cy="440.8" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="265.78" cy="455.87" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="269.15" cy="475.05" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="272.52" cy="484.19" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="275.87" cy="491.49" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="279.24" cy="492.86" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="282.61" cy="494.23" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="285.97" cy="491.49" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="289.34" cy="486.02" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="292.71" cy="482.82" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="296.07" cy="475.51" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="299.43" cy="472.77" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="302.8" cy="470.95" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="306.17" cy="482.82" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="309.53" cy="491.95" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="312.9" cy="495.6" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="316.26" cy="494.69" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="319.62" cy="494.69" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="322.99" cy="496.52" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="326.36" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="329.72" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="333.09" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="336.45" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="339.82" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="343.18" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="346.55" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="349.92" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="353.28" cy="496.52" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="356.64" cy="496.97" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="360.01" cy="496.97" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="363.37" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="366.74" cy="496.97" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="370.11" cy="496.97" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="373.47" cy="496.97" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="376.83" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="380.2" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="383.57" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="386.93" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="390.3" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="393.67" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="397.03" cy="497.43" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="400.39" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="403.76" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="407.12" cy="496.52" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="410.49" cy="496.06" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="413.86" cy="495.6" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="417.22" cy="496.97" rx="1.29" ry="1.45"/>
+    <path class="cls-27" d="m420.58,495.07c.71,0,1.29.65,1.29,1.45s-.58,1.45-1.29,1.45-1.29-.65-1.29-1.45.58-1.45,1.29-1.45Z"/>
+    <ellipse class="cls-27" cx="423.95" cy="496.06" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="427.32" cy="496.06" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="430.68" cy="494.69" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="434.05" cy="495.6" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="437.42" cy="495.6" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="440.78" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="444.14" cy="497.88" rx="1.29" ry="1.45"/>
+    <ellipse class="cls-27" cx="447.51" cy="497.88" rx="1.29" ry="1.45"/>
+    <line class="cls-2" x1="252.32" y1="501.32" x2="252.32" y2="425.96"/>
+    <line class="cls-11" x1="245.59" y1="501.32" x2="245.59" y2="425.96"/>
+    <rect class="cls-6" x="30.54" y="425.96" width="436.82" height="75.36"/>
+  </g>
+  <g class="cls-91">
+    <rect class="cls-49" x="30.54" y="210.23" width="436.18" height="190.48"/>
+    <line class="cls-5" x1="30.54" y1="399.79" x2="466.71" y2="399.79"/>
+    <line class="cls-5" x1="30.54" y1="353.32" x2="466.71" y2="353.32"/>
+    <line class="cls-5" x1="30.54" y1="306.86" x2="466.71" y2="306.86"/>
+    <line class="cls-5" x1="30.54" y1="260.4" x2="466.71" y2="260.4"/>
+    <line class="cls-5" x1="30.54" y1="213.94" x2="466.71" y2="213.94"/>
+    <polyline class="cls-23" points="50.37 306.86 50.76 321.83 51.16 326.69 51.55 330.72 51.95 337.96 52.34 330.86 52.75 322.92 53.15 328.67 53.54 326.02 53.94 325.17 54.33 320.9 54.73 324.77 55.12 332.37 55.53 336.4 55.92 338.47 56.32 338.82 56.71 339.66 57.11 356.15 57.51 348.66 57.9 352.07 58.31 346.4 58.7 347.9 59.1 353.47 59.49 355.09 59.89 352.86 60.28 365.63 60.68 351.05 61.08 343.26 61.48 341.83 61.88 335.21 62.27 343.02 62.67 342.53 63.06 329.62 63.46 320.62 63.86 328.72 64.26 329.84 64.65 318.82 65.05 319.84 65.45 319.32 65.84 321.48 66.24 313.17 66.64 309.72 67.04 306.25 67.43 300.28 67.83 307.25 68.22 295.34 68.62 310.42 69.02 308.38 69.42 309.54 69.82 322.71 70.21 314.8 70.61 320.28 71 300.84 71.4 291.97 71.79 299.94 72.2 301.35 72.59 299.37 72.99 304.08 73.39 298.55 73.78 289.05 74.18 291.3 74.57 296 74.98 295.07 75.37 289.41 75.77 308.35 76.16 307.6 76.56 300.88 76.95 312.36 77.35 317.36 77.76 308.45 78.15 319.82 78.55 323.63 78.94 318.8 79.34 332.06 79.73 328.07 80.13 331.95 80.53 319.05 80.93 314.91 81.32 319.63 81.72 329.04 82.12 346.44 82.51 349.13 82.91 336.39 83.31 330.01 83.71 332.48 84.1 335.68 84.5 332.08 84.89 334.59 85.29 331.86 85.69 332.01 86.09 334.65 86.49 341.52 86.88 332 87.28 328.66 87.67 331.76 88.07 324.48 88.46 324.14 88.87 327.94 89.26 323.88 89.66 320.28 90.06 329.06 90.45 334.13 90.85 335.84 91.24 337.49 91.65 345.71 92.04 335.15 92.44 339.89 92.83 343.1 93.23 327.51 93.63 315.16 94.02 326.39 94.43 327.57 94.82 330.29 95.22 325.45 95.61 319.03 96.01 318.88 96.4 313.91 96.81 316.34 97.2 319.3 97.6 325.3 98 324.55 98.39 335.55 98.79 340.16 99.18 335.26 99.59 333.02 99.98 337.98 100.38 334.52 100.77 330.09 101.17 315.56 101.56 315.82 101.96 316.35 102.37 310.2 102.76 319.06 103.16 314.75 103.55 309.88 103.95 311.21 104.34 312.93 104.74 302.25 105.14 300.03 105.54 306.79 105.93 300.06 106.33 299.06 106.73 301.39 107.12 297.98 107.52 302.36 107.92 309.09 108.32 313.86 108.71 307.06 109.11 293.2 109.5 302.93 109.9 298.4 110.3 307.46 110.7 313.32 111.1 311.85 111.49 309.79 111.89 305.68 112.28 312.52 112.68 319.15 113.07 316.26 113.48 314.2 113.87 298.58 114.27 288.07 114.67 293.29 115.06 295.02 115.46 299.81 115.85 294.76 116.26 300.64 116.65 308.28 117.05 306.05 117.44 311.86 117.84 301.47 118.24 307.16 118.63 302.35 119.04 301.21 119.43 297.81 119.83 309.37 120.22 315.49 120.62 316.45 121.01 309.78 121.41 300.09 121.81 309.9 122.21 316.83 122.61 312.13 123 321.67 123.4 334.39 123.79 331.31 124.19 329.74 124.59 316.32 124.99 319.54 125.38 325.23 125.78 313.78 126.17 318.69 126.57 317.01 126.97 319.45 127.37 315.11 127.77 323.5 128.16 318.94 128.56 322.09 128.95 332.18 129.35 330.7 129.74 340.79 130.15 335.73 130.54 327.65 130.94 323.79 131.34 315.39 131.73 308.6 132.13 310.28 132.52 313.73 132.93 308.05 133.32 298.86 133.72 280.69 134.11 282.42 134.51 301.42 134.91 305.21 135.3 314.11 135.71 322.38 136.1 332.4 136.5 339.33 136.89 324.26 137.29 331.91 137.68 322.87 138.08 325.8 138.48 311.16 138.88 306.84 139.28 314.23 139.67 312.36 140.07 312.4 140.46 294.44 140.86 290.21 141.26 302.53 141.66 310.57 142.05 306.31 142.45 308.54 142.85 307.15 143.24 310.17 143.64 311.35 144.04 311.1 144.44 317.51 144.83 320.13 145.23 306.89 145.62 315.47 146.02 316.35 146.41 320.91 146.82 313.1 147.22 310.21 147.61 311.85 148.01 307.99 148.4 305.82 148.8 298.65 149.19 301.09 149.6 296.96 149.99 297.77 150.39 296.61 150.78 299.83 151.18 294.31 151.58 293.48 151.97 296.66 152.38 284.07 152.77 296.03 153.17 298.34 153.56 303.87 153.96 305.79 154.35 305.76 154.75 303.79 155.15 307.33 155.55 313.62 155.95 309.6 156.34 307.89 156.74 312.83 157.13 315.98 157.53 311.21 157.93 307.88 158.33 296.1 158.72 296.95 159.12 306.88 159.52 310.12 159.91 307.49 160.32 311.05 160.71 310.2 161.11 305.27 161.5 301.23 161.9 307.98 162.29 307.78 162.69 307.07 163.09 304.66 163.49 300.03 163.89 304.56 164.28 300.15 164.68 299.94 165.07 306.5 165.47 300.67 165.87 309.14 166.27 309.3 166.66 312.48 167.06 307.34 167.46 307.85 167.85 306.34 168.25 312.03 168.65 313.39 169.05 313.34 169.44 310.53 169.84 314.13 170.23 307.65 170.63 300.82 171.02 296.46 171.43 279.45 171.83 288.88 172.22 291.57 172.62 305.7 173.01 307.91 173.41 311.26 173.8 311.43 174.21 313.28 174.6 314.17 175 306.64 175.39 312.5 175.79 311.62 176.19 311.97 176.58 306.92 176.99 297.76 177.38 290.78 177.78 292.74 178.17 288.73 178.57 292.13 178.96 283.73 179.36 288.21 179.76 293.77 180.16 297.8 180.56 292.3 180.95 287.72 181.35 292.72 181.74 288.55 182.14 292 182.54 289.68 182.94 296.05 183.33 283.9 183.73 290.33 184.13 273.01 184.52 276.08 184.92 274.47 185.32 293.49 185.72 295.75 186.11 298.38 186.51 283.32 186.9 292.59 187.3 285.72 187.7 280.43 188.1 273.98 188.5 272.5 188.89 268.35 189.29 267.51 189.68 278.28 190.08 268.09 190.47 268.75 190.88 271.83 191.27 263.22 191.67 269.07 192.07 277.09 192.46 279.01 192.86 275.08 193.25 273.99 193.66 285.18 194.05 298.13 194.45 312.48 194.84 323.07 195.24 314.2 195.63 312.65 196.03 312.83 196.44 314.55 196.83 312.31 197.23 309.27 197.62 311.84 198.02 304.06 198.41 290.09 198.81 287.8 199.21 283.09 199.61 292.16 200 310.58 200.4 312.67 200.8 312.22 201.19 309.83 201.59 313.86 201.99 308.01 202.39 311.94 202.78 312.89 203.18 317.17 203.57 323.2 203.97 321.88 204.37 316.05 204.77 321.38 205.17 314.37 205.56 307.92 205.96 306.43 206.35 306.28 206.75 301.55 207.14 302.92 207.55 297.85 207.94 304.84 208.34 300.88 208.74 306.99 209.13 307.85 209.53 307.41 209.92 321.07 210.33 320.76 210.72 327.51 211.12 323.29 211.51 321.4 211.91 317.53 212.31 306.31 212.7 302.71 213.11 302.25 213.5 299.2 213.9 294.72 214.29 297.39 214.69 302.51 215.08 292.3 215.48 287.99 215.88 291.78 216.28 287.26 216.68 285.14 217.07 293.96 217.47 292.06 217.86 297.1 218.26 289.36 218.66 292.27 219.06 302.48 219.45 287.94 219.85 286.29 220.24 282.08 220.64 280.41 221.04 285.14 221.44 280.32 221.84 279.82 222.23 287.64 222.63 285.21 223.02 290.49 223.42 293.44 223.82 300.93 224.22 305.92 224.61 290.86 225.01 302.61 225.41 297.97 225.8 286.1 226.2 286.48 226.6 296.47 227 294.52 227.39 292.8 227.79 290.86 228.18 280.01 228.58 275.56 228.98 277.53 229.38 279.92 229.78 277.27 230.17 275.05 230.57 277.07 230.96 289.5 231.36 292.77 231.75 288.57 232.16 283.74 232.55 296.88 232.95 306.44 233.35 307.79 233.74 315.16 234.14 311.53 234.53 316.56 234.94 328.08 235.33 326.86 235.73 319.54 236.12 323.03 236.52 328.32 236.92 333.02 237.31 335.34 237.72 338.09 238.11 339.68 238.51 346.18 238.9 341.28 239.3 330.5 239.69 321.88 240.09 324.5 240.49 320.11 240.89 319.87 241.29 313.28 241.68 316.9 242.08 317.6 242.47 300.99 242.87 296.42 243.27 290.48 243.67 294.78 244.06 291.29 244.46 283.76 244.85 273.8 245.25 278.79 245.65 286.16 246.05 281.53 246.45 292.5 246.84 282.89 247.24 269.55 247.63 271.49 248.03 263.16 248.42 261.32 248.83 265.99 249.22 274.57 249.62 271.42 250.02 268.5 250.41 265.44 250.81 268.96 251.2 273.3 251.61 264.34 252 270.95 252.4 268.66 252.79 265.56 253.19 264.19 253.59 269.78 253.98 271.26 254.39 277.25 254.78 273.83 255.18 265.89 255.57 265.33 255.97 264.14 256.36 279.87 256.76 279.8 257.16 264.01 257.56 248.87 257.96 235.02 258.35 225.54 258.75 231.38 259.14 241.08 259.54 251.38 259.94 247.72 260.34 243.55 260.73 237.83 261.13 247.53 261.53 247.06 261.92 252.09 262.32 254.85 262.72 253.71 263.12 268.19 263.51 266.52 263.91 270.2 264.3 270.52 264.7 265.96 265.09 245.8 265.5 241.52 265.9 238.89 266.29 240.79 266.69 239.53 267.08 249.89 267.48 240.58 267.87 260.12 268.28 268.66 268.67 271.43 269.07 274.61 269.46 267.7 269.86 274.92 270.26 276.23 270.65 273.58 271.06 269.7 271.45 278.82 271.85 283.52 272.24 282.63 272.64 280.48 273.03 272.08 273.43 283.79 273.83 289.29 274.23 295.76 274.63 298.88 275.02 296.79 275.42 299.35 275.81 298.96 276.21 294.41 276.61 294.02 277.01 297.76 277.4 297.49 277.8 297.85 278.2 296.56 278.59 286.03 278.99 278.55 279.39 286.07 279.79 282.43 280.18 286.96 280.58 284.06 280.97 287.21 281.37 278.96 281.77 277.75 282.17 274.79 282.57 299.14 282.96 292.15 283.36 290.64 283.75 295.13 284.15 298.1 284.55 283.14 284.95 278.79 285.34 277.11 285.74 273.74 286.14 265.6 286.53 271.04 286.93 275.07 287.33 273.14 287.73 267.72 288.12 271.53 288.52 262.08 288.91 268.14 289.31 273.03 289.7 263.03 290.11 265.34 290.51 265.25 290.9 265.44 291.3 267.98 291.69 271.65 292.09 275.48 292.48 264.51 292.89 264.42 293.28 268.35 293.68 265.21 294.07 260.55 294.47 264.42 294.87 262.57 295.26 269.12 295.67 268.64 296.06 265.95 296.46 271 296.85 274.51 297.25 278.78 297.64 294.11 298.04 309.5 298.44 318.61 298.84 316.01 299.24 312.76 299.63 306.67 300.03 293.17 300.42 282.22 300.82 289.78 301.22 280.51 301.62 280.11 302.01 278.67 302.41 271.03 302.81 265.33 303.2 259.99 303.6 253.02 304 265.65 304.4 272.75 304.79 280.72 305.19 284.14 305.58 274.01 305.98 278.53 306.38 279.35 306.78 263 307.18 260.84 307.57 269.66 307.97 270.67 308.36 268.1 308.76 266.76 309.15 276.6 309.56 272.91 309.95 280.04 310.35 278.14 310.75 266.52 311.14 280.41 311.54 292.13 311.93 296.74 312.34 299.62 312.73 300.28 313.13 290.21 313.52 277.19 313.92 290.51 314.31 292.73 314.71 298.71 315.12 296.2 315.51 286.25 315.91 285.81 316.3 287.45 316.7 292.59 317.09 301.99 317.49 306.1 317.89 297.91 318.29 306.5 318.68 306.38 319.08 305.47 319.48 301.71 319.87 297.56 320.27 304.98 320.67 303.22 321.07 303.28 321.46 309.81 321.86 305.39 322.25 303.13 322.65 304.28 323.05 298.41 323.45 289.13 323.85 282.02 324.24 286.8 324.64 294.75 325.03 289.59 325.43 285.02 325.82 282.67 326.23 279.17 326.62 284.71 327.02 289.36 327.42 282.13 327.81 281.93 328.21 274.09 328.6 277.45 329.01 279.7 329.4 294.44 329.8 294.56 330.19 292.81 330.59 289.22 330.99 312.96 331.38 305.11 331.79 304.61 332.18 315.75 332.58 314.74 332.97 316.73 333.37 323.39 333.76 300.97 334.16 301.84 334.56 307.63 334.96 301.14 335.36 304.06 335.75 297.23 336.15 291.63 336.54 290.44 336.94 288.03 337.34 292.12 337.74 291.54 338.13 296.6 338.53 295.11 338.92 303.71 339.32 302.43 339.72 319.14 340.12 320.5 340.52 329.33 340.91 321.59 341.31 311.97 341.7 311.3 342.1 297 342.49 296 342.9 301.68 343.29 299.88 343.69 297.6 344.09 304.44 344.48 293.16 344.88 286.08 345.27 294.95 345.68 290.86 346.07 289.46 346.47 279.33 346.86 280.72 347.26 279.67 347.66 278.08 348.06 280.09 348.46 281.72 348.85 282.8 349.25 289.35 349.64 299.84 350.04 305.97 350.43 299.06 350.84 292.74 351.23 292.63 351.63 294.25 352.03 296.56 352.42 296.85 352.82 296.04 353.21 306.18 353.62 304.77 354.01 301.07 354.41 304.55 354.8 312.42 355.2 307.65 355.6 305.01 355.99 294.5 356.4 295.43 356.79 298.53 357.19 293.22 357.58 288.65 357.98 290.27 358.37 290.87 358.77 293.36 359.17 291.55 359.57 296.44 359.97 306.06 360.36 302.23 360.76 303.32 361.15 296.16 361.55 295.96 361.95 294.91 362.35 308.4 362.74 309.19 363.14 312.59 363.53 308.34 363.93 309.3 364.33 311.08 364.73 305.85 365.13 301.59 365.52 307.7 365.92 300.13 366.31 291.2 366.71 298.66 367.1 314.98 367.51 323.19 367.9 320.65 368.3 312.08 368.7 303.58 369.09 304.32 369.49 302.83 369.88 300.26 370.29 306.5 370.68 313 371.08 310.98 371.47 311.09 371.87 308.8 372.27 310.76 372.66 303.24 373.07 275.77 373.46 283.89 373.86 276.89 374.25 275.91 374.65 281.99 375.04 288.27 375.44 298.71 375.84 288.91 376.24 293.98 376.64 300.07 377.03 290.99 377.43 298.64 377.82 289.13 378.22 277.62 378.62 278.99 379.02 288.46 379.41 286.68 379.81 289.92 380.21 303.37 380.6 301.18 381 316.79 381.4 318.58 381.8 311.26 382.19 313.4 382.59 306.95 382.98 307.46 383.38 304.85 383.77 302.66 384.18 300.16 384.58 293.83 384.97 300.57 385.37 283.56 385.76 288.89 386.16 303.61 386.55 302.71 386.96 294.07 387.35 303.39 387.75 294.2 388.14 279.52 388.54 275.12 388.94 262.46 389.33 272.87 389.74 276.04 390.13 282.88 390.53 275.95 390.92 286.08 391.32 294.44 391.71 288.92 392.11 292.93 392.51 289.16 392.91 287.85 393.31 293.22 393.7 304.97 394.1 306.16 394.49 318.14 394.89 323.28 395.29 319.8 395.69 310.27 396.08 304.63 396.48 295.16 396.88 287.29 397.27 281.12 397.67 282.84 398.07 280.69 398.47 284.3 398.86 296.68 399.26 298.6 399.65 294.61 400.05 293.84 400.45 295.03 400.85 297.17 401.25 306.94 401.64 314.89 402.04 321.33 402.43 320.64 402.83 336.13 403.22 327.9 403.63 321.9 404.02 311.82 404.42 306.65 404.82 304.44 405.21 302.02 405.61 310.46 406 315.06 406.41 326.02 406.8 325.13 407.2 328.82 407.59 332.31 407.99 336.6 408.38 337.07 408.78 324.94 409.19 314.23 409.58 310.31 409.98 305.92 410.37 300.66 410.77 290.74 411.16 283.96 411.57 280.62 411.96 275.96 412.36 277.93 412.75 267.93 413.15 273.28 413.55 295.29 413.94 282.91 414.35 295.34 414.74 308.47 415.14 306.04 415.53 298.45 415.93 307.16 416.32 308.17 416.72 301.78 417.12 311.13 417.52 300.69 417.92 302.13 418.31 293.49 418.71 297.77 419.1 302.7 419.5 302.57 419.9 300.48 420.3 311.64 420.69 305.76 421.09 301.81 421.49 303.2 421.88 297.47 422.28 282.02 422.68 288.04 423.08 288.52 423.47 297.11 423.87 289.4 424.26 290.11 424.66 293.17 425.06 291.04 425.46 289.89 425.86 290.57 426.25 288.53 426.65 285.65 427.04 289.18 427.44 297.59 427.83 299.12 428.24 306.57 428.63 314.41 429.03 319.71 429.43 315.07 429.82 319.2 430.22 315.24 430.61 314.53 431.02 306.5 431.41 299.67 431.81 294.77 432.2 293.43 432.6 302.47 432.99 314.41 433.39 310.6 433.8 309.6 434.19 310.28 434.59 306.31 434.98 301.81 435.38 303.27 435.77 303.19 436.17 299.22 436.57 300.5 436.97 305.7 437.36 308.43 437.76 312.53 438.16 307.81 438.55 302.39 438.95 304.25 439.35 300.66 439.75 303.45 440.14 294.33 440.54 292.35 440.93 300.78 441.33 301.84 441.73 303.28 442.13 306.55 442.53 314.88 442.92 303.05 443.32 306.78 443.71 289.37 444.11 281.59 444.5 281.16 444.91 287.82 445.3 274.56 445.7 278.47 446.1 290.85 446.49 301.97 446.89 302.52"/>
+    <polyline class="cls-8" points="50.37 325.31 50.76 340.42 51.16 345.48 51.55 349.75 51.95 357.31 52.34 350.45 52.75 342.67 53.15 348.65 53.54 346.19 53.94 345.53 54.33 341.4 54.73 345.45 55.12 353.3 55.53 357.65 55.92 360.01 56.32 360.7 56.71 361.87 57.11 378.85 57.51 371.79 57.9 375.65 58.31 370.39 58.7 372.29 59.1 378.34 59.49 380.44 59.89 378.68 60.28 392.05 60.68 377.91 61.08 370.48 61.48 369.41 61.88 363.08 62.27 371.25 62.67 371.13 63.06 358.45 63.46 349.58 63.86 357.9 64.26 359.26 64.65 348.36 65.05 349.51 65.45 349.11 65.84 351.42 66.24 343.17 66.64 339.74 67.04 336.28 67.43 330.24 67.83 337.21 68.22 325.19 68.62 340.31 69.02 338.28 69.42 339.47 69.82 352.8 70.21 344.97 70.61 350.58 71 331.08 71.4 322.06 71.79 329.96 72.2 331.32 72.59 329.26 72.99 333.94 73.39 328.32 73.78 318.65 74.18 320.74 74.57 325.33 74.98 324.28 75.37 318.45 75.77 337.4 76.16 336.66 76.56 329.88 76.95 341.42 77.35 346.52 77.76 337.62 78.15 349.12 78.55 353.1 78.94 348.39 79.34 361.91 79.73 358.13 80.13 362.27 80.53 349.5 80.93 345.44 81.32 350.28 81.72 359.91 82.12 377.72 82.51 380.82 82.91 368.39 83.31 362.25 83.71 364.97 84.1 368.46 84.5 365.12 84.89 367.91 85.29 365.43 85.69 365.83 86.09 368.75 86.49 375.97 86.88 366.71 87.28 363.58 87.67 366.94 88.07 359.84 88.46 359.67 88.87 363.68 89.26 359.8 89.66 356.33 90.06 365.34 90.45 370.68 90.85 372.69 91.24 374.64 91.65 383.26 92.04 372.99 92.44 378.05 92.83 381.63 93.23 366.25 93.63 353.99 94.02 365.41 94.43 366.8 94.82 369.75 95.22 365.1 95.61 358.81 96.01 358.78 96.4 353.88 96.81 356.41 97.2 359.5 97.6 365.68 98 365.11 98.39 376.4 98.79 381.35 99.18 376.74 99.59 374.75 99.98 380.03 100.38 376.85 100.77 372.65 101.17 358.21 101.56 358.57 101.96 359.19 102.37 353.07 102.76 362.05 103.16 357.81 103.55 352.98 103.95 354.35 104.34 356.14 104.74 345.41 105.14 343.12 105.54 349.88 105.93 343.09 106.33 342.01 106.73 344.28 107.12 340.77 107.52 345.12 107.92 351.86 108.32 356.71 108.71 349.91 109.11 335.91 109.5 345.6 109.9 340.99 110.3 350.05 110.7 355.97 111.1 354.56 111.49 352.52 111.89 348.4 112.28 355.31 112.68 362.05 113.07 359.26 113.48 357.28 113.87 341.57 114.27 330.88 114.67 335.95 115.06 337.57 115.46 342.28 115.85 337.11 116.26 342.93 116.65 350.58 117.05 348.35 117.44 354.21 117.84 343.76 118.24 349.46 118.63 344.59 119.04 343.41 119.43 339.91 119.83 351.5 120.22 357.71 120.62 358.76 121.01 352.12 121.41 342.36 121.81 352.2 122.21 359.23 122.61 354.58 123 364.27 123.4 377.27 123.79 374.44 124.19 373.1 124.59 359.77 124.99 363.12 125.38 368.99 125.78 357.62 126.17 362.64 126.57 361.07 126.97 363.65 127.37 359.38 127.77 367.93 128.16 363.51 128.56 366.8 128.95 377.15 129.35 375.91 129.74 386.35 130.15 381.59 130.54 373.7 130.94 370.01 131.34 361.7 131.73 354.93 132.13 356.64 132.52 360.16 132.93 354.5 133.32 345.23 133.72 326.79 134.11 328.28 134.51 347.22 134.91 350.99 135.3 359.97 135.71 368.39 136.1 378.67 136.5 385.93 136.89 371.03 137.29 378.94 137.68 370.06 138.08 373.18 138.48 358.59 138.88 354.26 139.28 361.73 139.67 359.92 140.07 360.01 140.46 341.92 140.86 337.53 141.26 349.8 141.66 357.88 142.05 353.61 142.45 355.85 142.85 354.46 143.24 357.52 143.64 358.75 144.04 358.54 144.44 365.06 144.83 367.81 145.23 354.57 145.62 363.24 146.02 364.22 146.41 368.93 146.82 361.17 147.22 358.32 147.61 360.01 148.01 356.16 148.4 353.98 148.8 346.72 149.19 349.1 149.6 344.89 149.99 345.6 150.39 344.34 150.78 347.48 151.18 341.84 151.58 340.87 151.97 343.94 152.38 331.12 152.77 342.97 153.17 345.2 153.56 350.7 153.96 352.61 154.35 352.57 154.75 350.57 155.15 354.11 155.55 360.46 155.95 356.48 156.34 354.78 156.74 359.78 157.13 363.02 157.53 358.29 157.93 354.98 158.33 343.08 158.72 343.84 159.12 353.76 159.52 357.04 159.91 354.41 160.32 358.02 160.71 357.2 161.11 352.26 161.5 348.16 161.9 354.92 162.29 354.73 162.69 354.01 163.09 351.58 163.49 346.88 163.89 351.4 164.28 346.92 164.68 346.63 165.07 353.2 165.47 347.3 165.87 355.79 166.27 355.97 166.66 359.21 167.06 354.08 167.46 354.6 167.85 353.08 168.25 358.83 168.65 360.25 169.05 360.27 169.44 357.5 169.84 361.17 170.23 354.7 170.63 347.8 171.02 343.34 171.43 326.05 171.83 335.3 172.22 337.84 172.62 351.96 173.01 354.18 173.41 357.57 173.8 357.78 174.21 359.7 174.6 360.66 175 353.14 175.39 359.05 175.79 358.22 176.19 358.62 176.58 353.57 176.99 344.33 177.38 337.18 177.78 338.99 178.17 334.8 178.57 338.05 178.96 329.42 179.36 333.72 179.76 339.14 180.16 343.07 180.56 337.43 180.95 332.65 181.35 337.52 181.74 333.16 182.14 336.45 182.54 333.96 182.94 340.23 183.33 327.84 183.73 334.1 184.13 316.44 184.52 319.2 184.92 317.27 185.32 336.15 185.72 338.3 186.11 340.84 186.51 325.55 186.9 334.67 187.3 327.59 187.7 322.03 188.1 315.25 188.5 313.42 188.89 308.88 189.29 307.64 189.68 318.12 190.08 307.54 190.47 307.81 190.88 310.55 191.27 301.49 191.67 306.96 192.07 314.68 192.46 316.31 192.86 312.06 193.25 310.65 193.66 321.62 194.05 334.48 194.45 348.89 194.84 359.64 195.24 350.86 195.63 349.36 196.03 349.6 196.44 351.38 196.83 349.2 197.23 346.19 197.62 348.82 198.02 341 198.41 326.86 198.81 324.39 199.21 319.43 199.61 328.35 200 346.8 200.4 348.95 200.8 348.56 201.19 346.19 201.59 350.31 201.99 344.46 202.39 348.45 202.78 349.46 203.18 353.84 203.57 360.04 203.97 358.87 204.37 353.13 204.77 358.61 205.17 351.67 205.56 345.24 205.96 343.74 206.35 343.58 206.75 338.81 207.14 340.13 207.55 334.96 207.94 341.94 208.34 337.92 208.74 344.03 209.13 344.9 209.53 344.45 209.92 358.26 210.33 358.1 210.72 365.05 211.12 361.01 211.51 359.27 211.91 355.49 212.31 344.27 212.7 340.63 213.11 340.13 213.5 336.99 213.9 332.39 214.29 334.96 214.69 340.05 215.08 329.69 215.48 325.19 215.88 328.82 216.28 324.09 216.68 321.77 217.07 330.45 217.47 328.41 217.86 333.35 218.26 325.43 218.66 328.19 219.06 338.36 219.45 323.63 219.85 321.77 220.24 317.31 220.64 315.37 221.04 319.89 221.44 314.79 221.84 314.02 222.23 321.64 222.63 318.99 223.02 324.11 223.42 326.93 223.82 334.35 224.22 339.33 224.61 324.11 225.01 335.82 225.41 331.09 225.8 319.02 226.2 319.18 226.6 329.07 227 327 227.39 325.13 227.79 323.03 228.18 311.91 228.58 307.14 228.98 308.82 229.38 310.94 229.78 307.98 230.17 305.45 230.57 307.17 230.96 319.42 231.36 322.55 231.75 318.17 232.16 313.11 232.55 326.14 232.95 335.7 233.35 337.06 233.74 344.52 234.14 340.92 234.53 346.06 234.94 357.79 235.33 356.78 235.73 349.58 236.12 353.22 236.52 358.74 236.92 363.7 237.31 366.31 237.72 369.38 238.11 371.29 238.51 378.2 238.9 373.65 239.3 363.1 239.69 354.63 240.09 357.43 240.49 353.17 240.89 353.07 241.29 346.54 241.68 350.26 242.08 351.07 242.47 334.41 242.87 329.73 243.27 323.62 243.67 327.79 244.06 324.15 244.46 316.39 244.85 306.09 245.25 310.8 245.65 317.96 246.05 313.07 246.45 323.9 246.84 314.05 247.24 300.33 247.63 301.9 248.03 293.15 248.42 290.85 248.83 295.1 249.22 303.36 249.62 299.84 250.02 296.53 250.41 293.05 250.81 296.19 251.2 300.19 251.61 290.81 252 297.05 252.4 294.37 252.79 290.86 253.19 289.06 253.59 294.27 253.98 295.39 254.39 301.09 254.78 297.32 255.18 288.98 255.57 287.99 255.97 286.37 256.36 301.84 256.76 301.49 257.16 285.27 257.56 269.54 257.96 254.97 258.35 244.66 258.75 249.74 259.14 258.78 259.54 268.52 259.94 264.26 260.34 259.46 260.73 253.03 261.13 262.14 261.53 261.07 261.92 265.54 262.32 267.76 262.72 266.11 263.12 280.17 263.51 278.1 263.91 281.42 264.3 281.38 264.7 276.39 265.09 255.63 265.5 250.67 265.9 247.37 266.29 248.59 266.69 246.65 267.08 256.44 267.48 246.46 267.87 265.52 268.28 273.68 268.67 276.1 269.07 278.95 269.46 271.65 269.86 278.54 270.26 279.54 270.65 276.55 271.06 272.31 271.45 281.13 271.85 285.6 272.24 284.47 272.64 282.05 273.03 273.3 273.43 284.77 273.83 290.1 274.23 296.45 274.63 299.48 275.02 297.3 275.42 299.78 275.81 299.32 276.21 294.64 276.61 294.12 277.01 297.77 277.4 297.4 277.8 297.67 278.2 296.27 278.59 285.53 278.99 277.77 279.39 285.08 279.79 281.19 280.18 285.53 280.58 282.39 280.97 285.35 281.37 276.82 281.77 275.31 282.17 272.02 282.57 296.3 282.96 289.15 283.36 287.49 283.75 291.86 284.15 294.74 284.55 279.54 284.95 274.91 285.34 272.92 285.74 269.23 286.14 260.66 286.53 265.74 286.93 269.45 287.33 267.17 287.73 261.36 288.12 264.81 288.52 254.91 288.91 260.59 289.31 265.13 289.7 254.7 290.11 256.58 290.51 256.08 290.9 255.84 291.3 257.99 291.69 261.3 292.09 264.82 292.48 253.41 292.89 252.9 293.28 256.45 293.68 252.89 294.07 247.75 294.47 251.19 294.87 248.9 295.26 255.06 295.67 254.19 296.06 251.09 296.46 255.78 296.85 258.97 297.25 262.95 297.64 278.16 298.04 293.58 298.44 302.81 298.84 300.29 299.24 297.09 299.63 291.01 300.03 277.37 300.42 266.17 300.82 273.56 301.22 264.01 301.62 263.35 302.01 261.64 302.41 253.62 302.81 247.5 303.2 241.69 303.6 234.18 304 246.39 304.4 253.14 304.79 260.85 305.19 264.05 305.58 253.58 305.98 257.81 306.38 258.36 306.78 241.56 307.18 238.94 307.57 247.39 307.97 248.02 308.36 245.07 308.76 243.32 309.15 252.86 309.56 248.82 309.95 255.67 310.35 253.48 310.75 241.46 311.14 255.09 311.54 266.67 311.93 271.18 312.34 273.97 312.73 274.56 313.13 264.32 313.52 251.01 313.92 264.16 314.31 266.25 314.71 272.14 315.12 269.52 315.51 259.35 315.91 258.71 316.3 260.15 316.7 265.16 317.09 274.5 317.49 278.6 317.89 270.32 318.29 278.91 318.68 278.78 319.08 277.86 319.48 274.05 319.87 269.81 320.27 277.19 320.67 275.41 321.07 275.43 321.46 281.99 321.86 277.56 322.25 275.25 322.65 276.37 323.05 270.42 323.45 260.96 323.85 253.61 324.24 258.19 324.64 266.01 325.03 260.69 325.43 255.9 325.82 253.29 326.23 249.52 326.62 254.83 327.02 259.3 327.42 251.83 327.81 251.37 328.21 243.2 328.6 246.26 329.01 248.24 329.4 262.86 329.8 262.85 330.19 260.96 330.59 257.18 330.99 280.99 331.38 273.12 331.79 272.59 332.18 283.83 332.58 282.9 332.97 284.99 333.37 291.81 333.76 269.34 334.16 270.16 334.56 275.94 334.96 269.41 335.36 272.3 335.75 265.37 336.15 259.61 336.54 258.26 336.94 255.66 337.34 259.6 337.74 258.86 338.13 263.82 338.53 262.21 338.92 270.77 339.32 269.46 339.72 286.28 340.12 287.78 340.52 296.84 340.91 289.25 341.31 279.69 341.7 279.05 342.1 264.66 342.49 263.55 342.9 269.18 343.29 267.31 343.69 264.93 344.09 271.76 344.48 260.33 344.88 253.03 345.27 261.79 345.68 257.53 346.07 255.96 346.47 245.55 346.86 246.68 347.26 245.35 347.66 243.48 348.06 245.21 348.46 246.59 348.85 247.42 349.25 253.8 349.64 264.23 350.04 270.34 350.43 263.36 350.84 256.89 351.23 256.64 351.63 258.13 352.03 260.33 352.42 260.52 352.82 259.6 353.21 269.74 353.62 268.31 354.01 264.54 354.41 268.01 354.8 275.92 355.2 271.17 355.6 268.52 355.99 257.87 356.4 258.68 356.79 261.7 357.19 256.25 357.58 251.51 357.98 252.95 358.37 253.39 358.77 255.75 359.17 253.79 359.57 258.56 359.97 268.19 360.36 264.3 360.76 265.36 361.15 258.09 361.55 257.78 361.95 256.6 362.35 270.12 362.74 270.92 363.14 274.39 363.53 270.15 363.93 271.14 364.33 272.95 364.73 267.72 365.13 263.4 365.52 269.52 365.92 261.88 366.31 252.8 366.71 260.16 367.1 276.58 367.51 284.95 367.9 282.56 368.3 274.03 368.7 265.49 369.09 266.22 369.49 264.68 369.88 262.04 370.29 268.29 370.68 274.84 371.08 272.87 371.47 273.02 371.87 270.73 372.27 272.75 372.66 265.19 373.07 237.4 373.46 245.3 373.86 237.99 374.25 236.7 374.65 242.53 375.04 248.62 375.44 258.98 375.84 249 376.24 253.94 376.64 259.95 377.03 250.72 377.43 258.28 377.82 248.59 378.22 236.79 378.62 237.87 379.02 247.16 379.41 245.18 379.81 248.24 380.21 261.65 380.6 259.41 381 275.12 381.4 277.04 381.8 269.75 382.19 271.97 382.59 265.51 382.98 266.03 383.38 263.39 383.77 261.17 384.18 258.59 384.58 252.13 384.97 258.81 385.37 241.56 385.76 246.71 386.16 261.4 386.55 260.47 386.96 251.69 387.35 260.96 387.75 251.66 388.14 236.7 388.54 231.98 388.94 218.88 389.33 228.94 389.74 231.81 390.13 238.39 390.53 231.16 390.92 241.07 391.32 249.31 391.71 243.61 392.11 247.47 392.51 243.53 392.91 242.02 393.31 247.26 393.7 258.99 394.1 260.18 394.49 272.27 394.89 277.57 395.29 274.22 395.69 264.72 396.08 259.06 396.48 249.47 396.88 241.41 397.27 234.98 397.67 236.46 398.07 234.05 398.47 237.42 398.86 249.69 399.26 251.53 399.65 247.42 400.05 246.51 400.45 247.6 400.85 249.63 401.25 259.4 401.64 267.44 402.04 274.02 402.43 273.47 402.83 289.25 403.22 281.25 403.63 275.39 404.02 265.36 404.42 260.19 404.82 257.96 405.21 255.49 405.61 263.96 406 268.65 406.41 279.8 406.8 279.09 407.2 283.01 407.59 286.75 407.99 291.33 408.38 292.12 408.78 280.17 409.19 269.54 409.58 265.66 409.98 261.24 410.37 255.93 410.77 245.85 411.16 238.83 411.57 235.23 411.96 230.25 412.36 231.93 412.75 221.54 413.15 226.56 413.55 248.44 413.94 235.82 414.35 248.14 414.74 261.29 415.14 258.84 415.53 251.16 415.93 259.88 416.32 260.9 416.72 254.46 417.12 263.86 417.52 253.36 417.92 254.75 418.31 245.96 418.71 250.16 419.1 255.05 419.5 254.87 419.9 252.71 420.3 263.93 420.69 258.03 421.09 254.04 421.49 255.39 421.88 249.57 422.28 233.86 422.68 239.68 423.08 239.99 423.47 248.48 423.87 240.59 424.26 241.13 424.66 244.06 425.06 241.76 425.46 240.44 425.86 240.95 426.25 238.74 426.65 235.64 427.04 238.99 427.44 247.3 427.83 248.75 428.24 256.21 428.63 264.12 429.03 269.55 429.43 264.99 429.82 269.24 430.22 265.37 430.61 264.74 431.02 256.71 431.41 249.8 431.81 244.78 432.2 243.31 432.6 252.31 432.99 264.31 433.39 260.54 433.8 259.58 434.19 260.28 434.59 256.32 434.98 251.76 435.38 253.18 435.77 253.07 436.17 249.02 436.57 250.24 436.97 255.43 437.36 258.17 437.76 262.33 438.16 257.62 438.55 252.15 438.95 253.98 439.35 250.33 439.75 253.08 440.14 243.84 440.54 241.73 440.93 250.09 441.33 251.09 441.73 252.49 442.13 255.77 442.53 264.18 442.92 252.31 443.32 256.03 443.71 238.45 444.11 230.42 444.5 229.72 444.91 236.2 445.3 222.61 445.7 226.23 446.1 238.44 446.49 249.52 446.89 250.03"/>
+    <polyline class="cls-26" points="50.37 325.31 50.76 325.47 51.16 325.66 51.55 325.91 51.95 326.22 52.34 326.46 52.75 326.62 53.15 326.85 53.54 327.04 53.94 327.22 54.33 327.36 54.73 327.54 55.12 327.8 55.53 328.1 55.92 328.42 56.32 328.74 56.71 329.07 57.11 329.57 57.51 329.99 57.9 330.45 58.31 330.85 58.7 331.26 59.1 331.73 59.49 332.22 59.89 332.69 60.28 333.28 60.68 333.73 61.08 334.1 61.48 334.44 61.88 334.73 62.27 335.1 62.67 335.46 63.06 335.69 63.46 335.82 63.86 336.05 64.26 336.28 64.65 336.4 65.05 336.53 65.45 336.65 65.84 336.81 66.24 336.86 66.64 336.9 67.04 336.89 67.43 336.83 67.83 336.83 68.22 336.71 68.62 336.74 69.02 336.76 69.42 336.79 69.82 336.95 70.21 337.03 70.61 337.17 71 337.1 71.4 336.96 71.79 336.88 72.2 336.83 72.59 336.75 72.99 336.73 73.39 336.64 73.78 336.46 74.18 336.3 74.57 336.19 74.98 336.07 75.37 335.9 75.77 335.92 76.16 335.92 76.56 335.86 76.95 335.92 77.35 336.02 77.76 336.04 78.15 336.17 78.55 336.34 78.94 336.46 79.34 336.72 79.73 336.93 80.13 337.18 80.53 337.31 80.93 337.39 81.32 337.52 81.72 337.74 82.12 338.13 82.51 338.57 82.91 338.86 83.31 339.1 83.71 339.36 84.1 339.64 84.5 339.9 84.89 340.19 85.29 340.43 85.69 340.69 86.09 340.97 86.49 341.32 86.88 341.57 87.28 341.8 87.67 342.04 88.07 342.22 88.46 342.39 88.87 342.61 89.26 342.78 89.66 342.92 90.06 343.14 90.45 343.41 90.85 343.71 91.24 344.02 91.65 344.41 92.04 344.69 92.44 345.03 92.83 345.39 93.23 345.6 93.63 345.69 94.02 345.89 94.43 346.09 94.82 346.33 95.22 346.52 95.61 346.64 96.01 346.76 96.4 346.84 96.81 346.93 97.2 347.06 97.6 347.24 98 347.42 98.39 347.71 98.79 348.05 99.18 348.34 99.59 348.59 99.98 348.92 100.38 349.19 100.77 349.42 101.17 349.51 101.56 349.61 101.96 349.7 102.37 349.74 102.76 349.85 103.16 349.94 103.55 349.97 103.95 350.01 104.34 350.08 104.74 350.03 105.14 349.96 105.54 349.96 105.93 349.89 106.33 349.81 106.73 349.75 107.12 349.66 107.52 349.62 107.92 349.64 108.32 349.71 108.71 349.72 109.11 349.58 109.5 349.53 109.9 349.45 110.3 349.46 110.7 349.52 111.1 349.57 111.49 349.6 111.89 349.59 112.28 349.64 112.68 349.77 113.07 349.86 113.48 349.94 113.87 349.85 114.27 349.66 114.67 349.53 115.06 349.41 115.46 349.34 115.85 349.22 116.26 349.16 116.65 349.16 117.05 349.16 117.44 349.21 117.84 349.16 118.24 349.16 118.63 349.11 119.04 349.05 119.43 348.96 119.83 348.99 120.22 349.07 120.62 349.17 121.01 349.2 121.41 349.14 121.81 349.16 122.21 349.27 122.61 349.32 123 349.47 123.4 349.74 123.79 349.99 124.19 350.22 124.59 350.32 124.99 350.44 125.38 350.64 125.78 350.7 126.17 350.82 126.57 350.92 126.97 351.05 127.37 351.13 127.77 351.3 128.16 351.43 128.56 351.58 128.95 351.83 129.35 352.07 129.74 352.42 130.15 352.71 130.54 352.92 130.94 353.09 131.34 353.18 131.73 353.19 132.13 353.23 132.52 353.3 132.93 353.31 133.32 353.23 133.72 352.96 134.11 352.72 134.51 352.66 134.91 352.64 135.3 352.72 135.71 352.87 136.1 353.13 136.5 353.46 136.89 353.64 137.29 353.89 137.68 354.05 138.08 354.24 138.48 354.29 138.88 354.29 139.28 354.36 139.67 354.42 140.07 354.47 140.46 354.34 140.86 354.18 141.26 354.13 141.66 354.17 142.05 354.17 142.45 354.19 142.85 354.19 143.24 354.22 143.64 354.26 144.04 354.31 144.44 354.42 144.83 354.55 145.23 354.55 145.62 354.64 146.02 354.73 146.41 354.88 146.82 354.94 147.22 354.97 147.61 355.03 148.01 355.03 148.4 355.03 148.8 354.94 149.19 354.88 149.6 354.79 149.99 354.69 150.39 354.58 150.78 354.52 151.18 354.39 151.58 354.25 151.97 354.15 152.38 353.92 152.77 353.81 153.17 353.73 153.56 353.69 153.96 353.68 154.35 353.67 154.75 353.65 155.15 353.65 155.55 353.71 155.95 353.74 156.34 353.76 156.74 353.81 157.13 353.9 157.53 353.95 157.93 353.96 158.33 353.85 158.72 353.75 159.12 353.75 159.52 353.78 159.91 353.79 160.32 353.83 160.71 353.87 161.11 353.85 161.5 353.79 161.9 353.8 162.29 353.81 162.69 353.81 163.09 353.79 163.49 353.72 163.89 353.7 164.28 353.64 164.68 353.56 165.07 353.56 165.47 353.5 165.87 353.52 166.27 353.54 166.66 353.6 167.06 353.61 167.46 353.62 167.85 353.61 168.25 353.66 168.65 353.73 169.05 353.79 169.44 353.83 169.84 353.9 170.23 353.91 170.63 353.85 171.02 353.75 171.43 353.47 171.83 353.29 172.22 353.13 172.62 353.12 173.01 353.13 173.41 353.18 173.8 353.22 174.21 353.29 174.6 353.36 175 353.36 175.39 353.42 175.79 353.46 176.19 353.52 176.58 353.52 176.99 353.42 177.38 353.26 177.78 353.12 178.17 352.94 178.57 352.79 178.96 352.55 179.36 352.37 179.76 352.23 180.16 352.14 180.56 351.99 180.95 351.8 181.35 351.66 181.74 351.47 182.14 351.32 182.54 351.15 182.94 351.04 183.33 350.8 183.73 350.64 184.13 350.3 184.52 349.98 184.92 349.66 185.32 349.52 185.72 349.41 186.11 349.33 186.51 349.09 186.9 348.94 187.3 348.73 187.7 348.47 188.1 348.13 188.5 347.78 188.89 347.4 189.29 346.99 189.68 346.71 190.08 346.32 190.47 345.94 190.88 345.58 191.27 345.14 191.67 344.76 192.07 344.45 192.46 344.18 192.86 343.86 193.25 343.53 193.66 343.3 194.05 343.21 194.45 343.27 194.84 343.43 195.24 343.51 195.63 343.57 196.03 343.63 196.44 343.71 196.83 343.76 197.23 343.78 197.62 343.84 198.02 343.81 198.41 343.64 198.81 343.44 199.21 343.2 199.61 343.06 200 343.09 200.4 343.15 200.8 343.2 201.19 343.24 201.59 343.3 201.99 343.31 202.39 343.37 202.78 343.43 203.18 343.53 203.57 343.7 203.97 343.85 204.37 343.95 204.77 344.09 205.17 344.17 205.56 344.18 205.96 344.17 206.35 344.17 206.75 344.11 207.14 344.08 207.55 343.99 207.94 343.96 208.34 343.9 208.74 343.9 209.13 343.91 209.53 343.92 209.92 344.06 210.33 344.21 210.72 344.41 211.12 344.57 211.51 344.72 211.91 344.83 212.31 344.82 212.7 344.79 213.11 344.74 213.5 344.66 213.9 344.54 214.29 344.45 214.69 344.4 215.08 344.25 215.48 344.06 215.88 343.9 216.28 343.71 216.68 343.49 217.07 343.36 217.47 343.21 217.86 343.11 218.26 342.94 218.66 342.79 219.06 342.74 219.45 342.55 219.85 342.35 220.24 342.09 220.64 341.82 221.04 341.6 221.44 341.34 221.84 341.07 222.23 340.87 222.63 340.65 223.02 340.49 223.42 340.35 223.82 340.29 224.22 340.28 224.61 340.12 225.01 340.08 225.41 339.98 225.8 339.78 226.2 339.57 226.6 339.47 227 339.34 227.39 339.2 227.79 339.04 228.18 338.77 228.58 338.45 228.98 338.15 229.38 337.89 229.78 337.58 230.17 337.26 230.57 336.96 230.96 336.78 231.36 336.64 231.75 336.46 232.16 336.22 232.55 336.12 232.95 336.12 233.35 336.13 233.74 336.21 234.14 336.26 234.53 336.36 234.94 336.57 235.33 336.77 235.73 336.9 236.12 337.07 236.52 337.28 236.92 337.55 237.31 337.83 237.72 338.15 238.11 338.48 238.51 338.88 238.9 339.23 239.3 339.47 239.69 339.62 240.09 339.79 240.49 339.93 240.89 340.06 241.29 340.12 241.68 340.22 242.08 340.33 242.47 340.28 242.87 340.17 243.27 340 243.67 339.88 244.06 339.73 244.46 339.49 244.85 339.16 245.25 338.87 245.65 338.67 246.05 338.41 246.45 338.26 246.84 338.02 247.24 337.65 247.63 337.29 248.03 336.85 248.42 336.39 248.83 335.97 249.22 335.65 249.62 335.29 250.02 334.9 250.41 334.48 250.81 334.1 251.2 333.76 251.61 333.33 252 332.96 252.4 332.59 252.79 332.16 253.19 331.73 253.59 331.36 253.98 331 254.39 330.7 254.78 330.37 255.18 329.96 255.57 329.53 255.97 329.1 256.36 328.83 256.76 328.56 257.16 328.12 257.56 327.54 257.96 326.81 258.35 325.99 258.75 325.23 259.14 324.56 259.54 324 259.94 323.4 260.34 322.76 260.73 322.07 261.13 321.47 261.53 320.87 261.92 320.31 262.32 319.79 262.72 319.25 263.12 318.86 263.51 318.46 263.91 318.08 264.3 317.71 264.7 317.3 265.09 316.68 265.5 316.03 265.9 315.34 266.29 314.66 266.69 313.99 267.08 313.41 267.48 312.74 267.87 312.27 268.28 311.89 268.67 311.53 269.07 311.21 269.46 310.81 269.86 310.49 270.26 310.18 270.65 309.83 271.06 309.47 271.45 309.18 271.85 308.94 272.24 308.7 272.64 308.44 273.03 308.08 273.43 307.85 273.83 307.67 274.23 307.56 274.63 307.48 275.02 307.38 275.42 307.3 275.81 307.22 276.21 307.09 276.61 306.96 277.01 306.87 277.4 306.78 277.8 306.69 278.2 306.59 278.59 306.38 278.99 306.09 279.39 305.88 279.79 305.63 280.18 305.43 280.58 305.2 280.97 305 281.37 304.72 281.77 304.43 282.17 304.1 282.57 304.02 282.96 303.87 283.36 303.71 283.75 303.59 284.15 303.51 284.55 303.27 284.95 302.98 285.34 302.68 285.74 302.35 286.14 301.92 286.53 301.56 286.93 301.24 287.33 300.9 287.73 300.51 288.12 300.15 288.52 299.7 288.91 299.31 289.31 298.97 289.7 298.52 290.11 298.1 290.51 297.68 290.9 297.27 291.3 296.87 291.69 296.51 292.09 296.2 292.48 295.77 292.89 295.34 293.28 294.95 293.68 294.54 294.07 294.07 294.47 293.63 294.87 293.19 295.26 292.81 295.67 292.42 296.06 292.01 296.46 291.65 296.85 291.32 297.25 291.04 297.64 290.91 298.04 290.94 298.44 291.05 298.84 291.14 299.24 291.2 299.63 291.2 300.03 291.07 300.42 290.82 300.82 290.64 301.22 290.38 301.62 290.11 302.01 289.82 302.41 289.46 302.81 289.04 303.2 288.56 303.6 288.02 304 287.61 304.4 287.26 304.79 287 305.19 286.77 305.58 286.44 305.98 286.15 306.38 285.87 306.78 285.43 307.18 284.97 307.57 284.59 307.97 284.22 308.36 283.83 308.76 283.42 309.15 283.12 309.56 282.78 309.95 282.5 310.35 282.22 310.75 281.81 311.14 281.54 311.54 281.39 311.93 281.29 312.34 281.21 312.73 281.15 313.13 280.98 313.52 280.68 313.92 280.51 314.31 280.38 314.71 280.29 315.12 280.18 315.51 279.97 315.91 279.76 316.3 279.57 316.7 279.42 317.09 279.37 317.49 279.36 317.89 279.27 318.29 279.27 318.68 279.26 319.08 279.25 319.48 279.2 319.87 279.11 320.27 279.09 320.67 279.05 321.07 279.01 321.46 279.04 321.86 279.03 322.25 279 322.65 278.97 323.05 278.88 323.45 278.7 323.85 278.45 324.24 278.25 324.64 278.12 325.03 277.95 325.43 277.73 325.82 277.49 326.23 277.2 326.62 276.98 327.02 276.81 327.42 276.56 327.81 276.3 328.21 275.97 328.6 275.68 329.01 275.4 329.4 275.28 329.8 275.15 330.19 275.01 330.59 274.83 330.99 274.89 331.38 274.87 331.79 274.86 332.18 274.94 332.58 275.02 332.97 275.12 333.37 275.29 333.76 275.22 334.16 275.18 334.56 275.19 334.96 275.13 335.36 275.1 335.75 275 336.15 274.85 336.54 274.68 336.94 274.49 337.34 274.34 337.74 274.18 338.13 274.08 338.53 273.96 338.92 273.94 339.32 273.89 339.72 274.01 340.12 274.15 340.52 274.38 340.91 274.53 341.31 274.58 341.7 274.63 342.1 274.53 342.49 274.41 342.9 274.36 343.29 274.3 343.69 274.19 344.09 274.18 344.48 274.04 344.88 273.83 345.27 273.71 345.68 273.54 346.07 273.37 346.47 273.09 346.86 272.82 347.26 272.55 347.66 272.26 348.06 271.99 348.46 271.74 348.85 271.49 349.25 271.31 349.64 271.24 350.04 271.23 350.43 271.16 350.84 271.01 351.23 270.87 351.63 270.74 352.03 270.63 352.42 270.53 352.82 270.43 353.21 270.42 353.62 270.4 354.01 270.34 354.41 270.32 354.8 270.38 355.2 270.39 355.6 270.37 355.99 270.24 356.4 270.12 356.79 270.04 357.19 269.9 357.58 269.71 357.98 269.55 358.37 269.38 358.77 269.25 359.17 269.1 359.57 268.99 359.97 268.99 360.36 268.93 360.76 268.9 361.15 268.79 361.55 268.68 361.95 268.56 362.35 268.57 362.74 268.6 363.14 268.66 363.53 268.67 363.93 268.7 364.33 268.74 364.73 268.73 365.13 268.67 365.52 268.68 365.92 268.62 366.31 268.46 366.71 268.38 367.1 268.45 367.51 268.62 367.9 268.77 368.3 268.81 368.7 268.78 369.09 268.76 369.49 268.71 369.88 268.65 370.29 268.65 370.68 268.71 371.08 268.75 371.47 268.79 371.87 268.81 372.27 268.85 372.66 268.81 373.07 268.5 373.46 268.27 373.86 267.97 374.25 267.65 374.65 267.4 375.04 267.21 375.44 267.13 375.84 266.94 376.24 266.82 376.64 266.75 377.03 266.59 377.43 266.5 377.82 266.33 378.22 266.03 378.62 265.75 379.02 265.56 379.41 265.36 379.81 265.19 380.21 265.15 380.6 265.1 381 265.2 381.4 265.32 381.8 265.36 382.19 265.43 382.59 265.43 382.98 265.44 383.38 265.41 383.77 265.37 384.18 265.31 384.58 265.17 384.97 265.1 385.37 264.87 385.76 264.69 386.16 264.65 386.55 264.62 386.96 264.49 387.35 264.45 387.75 264.32 388.14 264.05 388.54 263.72 388.94 263.27 389.33 262.93 389.74 262.62 390.13 262.38 390.53 262.07 390.92 261.86 391.32 261.74 391.71 261.55 392.11 261.42 392.51 261.23 392.91 261.04 393.31 260.9 393.7 260.88 394.1 260.87 394.49 260.99 394.89 261.16 395.29 261.29 395.69 261.32 396.08 261.3 396.48 261.18 396.88 260.98 397.27 260.73 397.67 260.48 398.07 260.22 398.47 259.99 398.86 259.89 399.26 259.81 399.65 259.68 400.05 259.55 400.45 259.43 400.85 259.33 401.25 259.33 401.64 259.41 402.04 259.56 402.43 259.69 402.83 259.99 403.22 260.2 403.63 260.36 404.02 260.4 404.42 260.4 404.82 260.38 405.21 260.33 405.61 260.37 406 260.45 406.41 260.64 406.8 260.83 407.2 261.05 407.59 261.3 407.99 261.61 408.38 261.91 408.78 262.1 409.19 262.17 409.58 262.21 409.98 262.2 410.37 262.13 410.77 261.97 411.16 261.74 411.57 261.47 411.96 261.16 412.36 260.86 412.75 260.48 413.15 260.14 413.55 260.02 413.94 259.78 414.35 259.66 414.74 259.68 415.14 259.67 415.53 259.58 415.93 259.58 416.32 259.59 416.72 259.55 417.12 259.59 417.52 259.53 417.92 259.48 418.31 259.35 418.71 259.25 419.1 259.21 419.5 259.17 419.9 259.11 420.3 259.15 420.69 259.14 421.09 259.09 421.49 259.05 421.88 258.96 422.28 258.71 422.68 258.52 423.08 258.33 423.47 258.23 423.87 258.06 424.26 257.88 424.66 257.74 425.06 257.59 425.46 257.41 425.86 257.25 426.25 257.06 426.65 256.85 427.04 256.68 427.44 256.58 427.83 256.5 428.24 256.5 428.63 256.58 429.03 256.7 429.43 256.79 429.82 256.92 430.22 257 430.61 257.07 431.02 257.07 431.41 257 431.81 256.88 432.2 256.74 432.6 256.7 432.99 256.77 433.39 256.81 433.8 256.83 434.19 256.87 434.59 256.87 434.98 256.82 435.38 256.78 435.77 256.74 436.17 256.67 436.57 256.6 436.97 256.59 437.36 256.6 437.76 256.66 438.16 256.67 438.55 256.62 438.95 256.6 439.35 256.54 439.75 256.5 440.14 256.37 440.54 256.23 440.93 256.17 441.33 256.12 441.73 256.08 442.13 256.08 442.53 256.16 442.92 256.12 443.32 256.12 443.71 255.94 444.11 255.68 444.5 255.43 444.91 255.23 445.3 254.91 445.7 254.63 446.1 254.46 446.49 254.41 446.89 254.37"/>
+    <line class="cls-2" x1="253.19" y1="400.7" x2="253.19" y2="210.23"/>
+    <line class="cls-11" x1="246.84" y1="400.7" x2="246.84" y2="210.23"/>
+  </g>
+  <g class="cls-65">
+    <rect class="cls-49" x="38.71" y="217.31" width="128.25" height="54.12"/>
+    <polyline class="cls-20" points="44.53 242.75 47.12 240.68 49.71 238.3 52.3 244.43 54.9 248.94 57.48 249.58 60.08 253.1 62.67 251.41 65.26 253.82 67.85 259.35 70.44 258.88 73.03 255.48 75.63 257.2 78.21 259.8 80.8 262.14 83.4 263.37 85.98 264.82 88.58 265.72 91.16 268.98 93.76 266.82 96.35 261.86 98.94 257.86 101.53 259.18 104.12 257.17 106.71 257.13 109.31 254.05 111.89 255.8 114.49 256.19 117.08 248.33 119.67 246.12 122.26 243.24 124.85 245.21 127.44 243.5 130.03 239.84 132.62 234.98 135.21 237.21"/>
+    <polyline class="cls-18" points="44.53 249.39 47.12 249.3 49.71 249.19 52.3 249.14 54.9 249.14 57.48 249.14 60.08 249.19 62.67 249.21 65.26 249.25 67.85 249.35 70.44 249.45 73.03 249.51 75.63 249.58 78.21 249.68 80.8 249.81 83.4 249.95 85.98 250.1 88.58 250.26 91.16 250.44 93.76 250.6 96.35 250.72 98.94 250.79 101.53 250.87 104.12 250.94 106.71 251 109.31 251.03 111.89 251.07 114.49 251.13 117.08 251.1 119.67 251.05 122.26 250.97 124.85 250.91 127.44 250.83 130.03 250.72 132.62 250.57 135.21 250.44"/>
+    <polyline class="cls-13" points="44.53 228.71 47.12 226.73 49.71 224.46 52.3 230.64 54.9 235.15 57.48 235.79 60.08 239.26 62.67 237.55 65.26 239.92 67.85 245.35 70.44 244.78 73.03 241.32 75.63 242.97 78.21 245.46 80.8 247.68 83.4 248.77 85.98 250.07 88.58 250.82 91.16 253.89 93.76 251.57 96.35 246.49 98.94 242.43 101.53 243.66 104.12 241.59 106.71 241.48 109.31 238.38 111.89 240.08 114.49 240.41 117.08 232.58 119.67 230.43 122.26 227.63 124.85 229.66 127.44 228.01 130.03 224.46 132.62 219.77 135.21 222.12"/>
+    <polyline class="cls-17" points="137.8 250.56 140.39 250.6 142.99 250.7 145.57 250.88 148.17 251.17 150.76 251.59 153.35 252.19 155.94 253.01 158.53 254.08 161.12 255.42"/>
+    <polyline class="cls-25" points="137.8 250.34 140.39 250.22 142.99 250.15 145.57 250.03 148.17 249.86 150.76 249.69 153.35 249.48 155.94 249.26 158.53 249.07 161.12 248.92"/>
+    <line class="cls-16" x1="136.51" y1="271.43" x2="136.51" y2="217.31"/>
+    <rect class="cls-7" x="38.71" y="217.31" width="128.25" height="54.12"/>
+  </g>
+  <g class="cls-32">
+    <rect class="cls-6" x="30.54" y="210.23" width="436.18" height="190.48"/>
+  </g>
+  <g class="cls-76">
+    <rect class="cls-49" x="30.54" y="509.56" width="436.18" height="75.36"/>
+    <line class="cls-5" x1="30.54" y1="581.49" x2="466.72" y2="581.49"/>
+    <line class="cls-5" x1="30.54" y1="556.59" x2="466.72" y2="556.59"/>
+    <line class="cls-5" x1="30.54" y1="531.67" x2="466.72" y2="531.67"/>
+    <polyline class="cls-4" points="50.37 556.59 53.73 581.49 57.09 581.49 60.45 581.49 63.81 556.59 67.17 531.67 70.53 562.81 73.89 581.49 77.26 569.04 80.61 575.27 83.98 575.27 87.33 556.59 90.7 581.49 94.05 575.27 97.42 575.27 100.77 569.04 104.14 525.44 107.5 525.44 110.86 569.04 114.22 544.13 117.58 581.49 120.94 569.04 124.3 562.81 127.66 581.49 131.02 569.04 134.38 575.27 137.74 575.27 141.1 569.04 144.46 575.27 147.82 575.27 151.18 581.49 154.54 569.04 157.9 575.27 161.26 575.27 164.62 556.59 167.98 575.27 171.34 562.81 174.71 531.67 178.06 581.49 181.43 569.04 184.78 575.27 188.15 581.49 191.5 581.49 194.87 562.81 198.22 575.27 201.59 575.27 204.95 581.49 208.31 562.81 211.67 581.49 215.03 562.81 218.39 581.49 221.75 581.49 225.11 569.04 228.47 581.49 231.83 562.81 235.2 575.27 238.55 569.04 241.92 575.27 245.27 569.04 248.64 581.49 251.99 581.49 255.36 562.81 258.71 581.49 262.08 581.49 265.44 581.49 268.8 575.27 272.16 562.81 275.52 581.49 278.88 575.27 282.23 562.81 285.6 581.49 288.95 550.36 292.32 556.59 295.68 581.49 299.04 569.04 302.4 581.49 305.76 575.27 309.12 581.49 312.48 556.59 315.84 537.9 319.2 569.04 322.56 562.81 325.92 556.59 329.28 556.59 332.65 569.04 336 581.49 339.37 562.81 342.72 556.59 346.09 562.81 349.44 581.49 352.81 562.81 356.16 581.49 359.53 581.49 362.89 562.81 366.25 562.81 369.61 550.36 372.97 569.04 376.33 519.21 379.69 575.27 383.05 537.9 386.41 525.44 389.77 562.81 393.13 562.81 396.49 575.27 399.85 581.49 403.21 575.27 406.57 550.36 409.93 575.27 413.29 569.04 416.65 537.9 420.01 512.99 423.38 569.04 426.73 575.27 430.1 556.59 433.45 556.59 436.82 550.36 440.17 581.49 443.54 575.27 446.89 519.21"/>
+    <ellipse class="cls-27" cx="50.37" cy="556.59" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="53.73" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="57.09" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="60.45" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="63.81" cy="556.59" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="67.17" cy="531.67" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="70.53" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="73.89" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="77.26" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="80.61" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="83.98" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="87.33" cy="556.59" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="90.7" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="94.05" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="97.42" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="100.77" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="104.14" cy="525.44" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="107.5" cy="525.44" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="110.86" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="114.22" cy="544.13" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="117.58" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="120.94" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="124.3" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="127.66" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="131.02" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="134.38" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="137.74" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="141.1" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="144.46" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="147.82" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="151.18" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="154.54" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="157.9" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="161.26" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="164.62" cy="556.59" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="167.98" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="171.34" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="174.71" cy="531.67" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="178.06" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="181.43" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="184.78" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="188.15" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="191.5" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="194.87" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="198.22" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="201.59" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="204.95" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="208.31" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="211.67" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="215.03" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="218.39" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="221.75" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="225.11" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="228.47" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="231.83" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="235.2" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="238.55" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="241.92" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="245.27" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="248.64" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="251.99" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="255.36" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="258.71" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="262.08" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="265.44" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="268.8" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="272.16" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="275.52" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="278.88" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="282.23" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="285.6" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="288.95" cy="550.36" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="292.32" cy="556.59" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="295.68" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="299.04" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="302.4" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="305.76" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="309.12" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="312.48" cy="556.59" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="315.84" cy="537.9" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="319.2" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="322.56" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="325.92" cy="556.59" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="329.28" cy="556.59" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="332.65" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="336" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="339.37" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="342.72" cy="556.59" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="346.09" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="349.44" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="352.81" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="356.16" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="359.53" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="362.89" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="366.25" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="369.61" cy="550.36" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="372.97" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="376.33" cy="519.21" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="379.69" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="383.05" cy="537.9" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="386.41" cy="525.44" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="389.77" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="393.13" cy="562.81" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="396.49" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="399.85" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="403.21" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="406.57" cy="550.36" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="409.93" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="413.29" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="416.65" cy="537.9" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="420.01" cy="512.99" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="423.38" cy="569.04" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="426.73" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="430.1" cy="556.59" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="433.45" cy="556.59" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="436.82" cy="550.36" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="440.17" cy="581.49" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="443.54" cy="575.27" rx="1.31" ry="1.45"/>
+    <ellipse class="cls-27" cx="446.89" cy="519.21" rx="1.31" ry="1.45"/>
+    <line class="cls-2" x1="251.99" y1="584.92" x2="251.99" y2="509.56"/>
+    <line class="cls-24" x1="420.01" y1="584.92" x2="420.01" y2="509.56"/>
+    <rect class="cls-6" x="30.54" y="509.56" width="436.18" height="75.36"/>
+  </g>
+  <g class="cls-73">
+    <rect class="cls-49" x="30.54" y="590.4" width="436.33" height="75.36"/>
+    <line class="cls-5" x1="30.54" y1="662.33" x2="466.87" y2="662.33"/>
+    <line class="cls-5" x1="30.54" y1="644.91" x2="466.87" y2="644.91"/>
+    <line class="cls-5" x1="30.54" y1="627.5" x2="466.87" y2="627.5"/>
+    <line class="cls-5" x1="30.54" y1="610.08" x2="466.87" y2="610.08"/>
+    <line class="cls-5" x1="30.54" y1="592.67" x2="466.87" y2="592.67"/>
+    <polyline class="cls-4" points="50.37 650.72 53.73 650.72 57.1 642.59 60.46 642.59 63.82 642.59 67.18 650.72 70.54 660.01 73.9 657.69 77.26 658.85 80.63 658.85 83.99 658.85 87.35 657.69 90.71 656.52 94.08 660.01 97.43 656.52 100.79 655.36 104.15 655.36 107.52 660.01 110.88 661.17 114.24 660.01 117.6 655.36 120.97 649.56 124.33 646.08 127.69 641.44 131.05 648.4 134.41 653.05 137.77 662.33 141.13 662.33 144.5 662.33 147.86 662.33 151.22 660.01 154.58 658.85 157.94 658.85 161.3 661.17 164.66 662.33 168.02 660.01 171.39 660.01 174.75 657.69 178.11 658.85 181.48 657.69 184.84 660.01 188.2 651.89 191.55 651.89 194.92 650.72 198.28 660.01 201.64 658.85 205 658.85 208.37 657.69 211.73 660.01 215.09 661.17 218.45 662.33 221.81 657.69 225.17 649.56 228.53 648.4 231.9 651.89 235.26 660.01 238.62 661.17 241.98 662.33 245.35 660.01 248.7 634.46 252.06 606.6 255.42 596.15 258.79 593.83 262.15 620.53 265.51 633.3 268.87 657.69 272.24 658.85 275.6 651.89 278.96 643.75 282.32 640.28 285.68 647.24 289.04 654.21 292.4 647.24 295.77 633.3 299.13 632.14 302.49 641.44 305.85 650.72 309.21 654.21 312.57 651.89 315.93 654.21 319.3 654.21 322.66 656.52 326.02 655.36 329.38 657.69 332.75 657.69 336.11 655.36 339.47 647.24 342.82 647.24 346.19 651.89 349.55 658.85 352.91 658.85 356.27 657.69 359.64 658.85 363 656.52 366.36 657.69 369.72 656.52 373.08 658.85 376.44 653.05 379.8 654.21 383.17 653.05 386.53 650.72 389.89 644.91 393.25 636.79 396.62 640.28 399.98 634.46 403.33 642.59 406.69 641.44 410.06 640.28 413.42 636.79 416.78 635.63 420.15 635.63 423.51 637.95 426.87 635.63 430.23 643.75 433.59 642.59 436.95 643.75 440.31 642.59 443.67 643.75 447.04 649.56"/>
+    <ellipse class="cls-27" cx="50.37" cy="650.72" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="53.73" cy="650.72" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="57.1" cy="642.59" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="60.46" cy="642.59" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="63.82" cy="642.59" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="67.18" cy="650.72" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="70.54" cy="660.01" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="73.9" cy="657.69" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="77.26" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="80.63" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="83.99" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="87.35" cy="657.69" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="90.71" cy="656.52" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="94.08" cy="660.01" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="97.43" cy="656.52" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="100.79" cy="655.36" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="104.15" cy="655.36" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="107.52" cy="660.01" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="110.88" cy="661.17" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="114.24" cy="660.01" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="117.6" cy="655.36" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="120.97" cy="649.56" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="124.33" cy="646.08" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="127.69" cy="641.44" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="131.05" cy="648.4" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="134.41" cy="653.05" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="137.77" cy="662.33" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="141.13" cy="662.33" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="144.5" cy="662.33" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="147.86" cy="662.33" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="151.22" cy="660.01" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="154.58" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="157.94" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="161.3" cy="661.17" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="164.66" cy="662.33" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="168.02" cy="660.01" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="171.39" cy="660.01" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="174.75" cy="657.69" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="178.11" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="181.48" cy="657.69" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="184.84" cy="660.01" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="188.2" cy="651.89" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="191.55" cy="651.89" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="194.92" cy="650.72" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="198.28" cy="660.01" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="201.64" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="205" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="208.37" cy="657.69" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="211.73" cy="660.01" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="215.09" cy="661.17" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="218.45" cy="662.33" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="221.81" cy="657.69" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="225.17" cy="649.56" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="228.53" cy="648.4" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="231.9" cy="651.89" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="235.26" cy="660.01" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="238.62" cy="661.17" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="241.98" cy="662.33" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="245.35" cy="660.01" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="248.7" cy="634.46" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="252.06" cy="606.6" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="255.42" cy="596.15" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="258.79" cy="593.83" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="262.15" cy="620.53" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="265.51" cy="633.3" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="268.87" cy="657.69" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="272.24" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="275.6" cy="651.89" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="278.96" cy="643.75" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="282.32" cy="640.28" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="285.68" cy="647.24" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="289.04" cy="654.21" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="292.4" cy="647.24" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="295.77" cy="633.3" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="299.13" cy="632.14" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="302.49" cy="641.44" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="305.85" cy="650.72" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="309.21" cy="654.21" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="312.57" cy="651.89" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="315.93" cy="654.21" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="319.3" cy="654.21" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="322.66" cy="656.52" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="326.02" cy="655.36" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="329.38" cy="657.69" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="332.75" cy="657.69" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="336.11" cy="655.36" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="339.47" cy="647.24" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="342.82" cy="647.24" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="346.19" cy="651.89" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="349.55" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="352.91" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="356.27" cy="657.69" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="359.64" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="363" cy="656.52" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="366.36" cy="657.69" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="369.72" cy="656.52" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="373.08" cy="658.85" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="376.44" cy="653.05" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="379.8" cy="654.21" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="383.17" cy="653.05" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="386.53" cy="650.72" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="389.89" cy="644.91" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="393.25" cy="636.79" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="396.62" cy="640.28" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="399.98" cy="634.46" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="403.33" cy="642.59" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="406.69" cy="641.44" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="410.06" cy="640.28" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="413.42" cy="636.79" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="416.78" cy="635.63" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="420.15" cy="635.63" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="423.51" cy="637.95" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="426.87" cy="635.63" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="430.23" cy="643.75" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="433.59" cy="642.59" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="436.95" cy="643.75" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="440.31" cy="642.59" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="443.67" cy="643.75" rx="1.32" ry="1.45"/>
+    <ellipse class="cls-27" cx="447.04" cy="649.56" rx="1.32" ry="1.45"/>
+    <line class="cls-2" x1="252.06" y1="665.76" x2="252.06" y2="590.4"/>
+    <rect class="cls-6" x="30.54" y="590.4" width="436.33" height="75.36"/>
+  </g>
+  <text class="cls-40" transform="translate(46.76 682.88)"><tspan x="0" y="0">0</tspan></text>
+  <text class="cls-40" transform="translate(135.18 682.88)"><tspan x="0" y="0">250</tspan></text>
+  <text class="cls-40" transform="translate(234.98 682.88)"><tspan x="0" y="0">500</tspan></text>
+  <text class="cls-40" transform="translate(334.78 682.88)"><tspan x="0" y="0">750</tspan></text>
+  <text class="cls-40" transform="translate(434.21 682.88)"><tspan x="0" y="0">1000</tspan></text>
+  <line class="cls-3" x1="49.74" y1="665.76" x2="49.74" y2="671.73"/>
+  <line class="cls-3" x1="446.36" y1="665.76" x2="446.36" y2="671.73"/>
+  <line class="cls-3" x1="343.85" y1="665.76" x2="343.85" y2="671.73"/>
+  <line class="cls-3" x1="244.25" y1="665.76" x2="244.25" y2="671.73"/>
+  <line class="cls-3" x1="143.64" y1="665.76" x2="143.64" y2="671.73"/>
+  <line class="cls-3" x1="30.54" y1="399.62" x2="24.57" y2="399.62"/>
+  <line class="cls-3" x1="31" y1="213.58" x2="25.03" y2="213.58"/>
+  <line class="cls-3" x1="30.54" y1="260.68" x2="24.57" y2="260.68"/>
+  <line class="cls-3" x1="30.54" y1="306.6" x2="24.57" y2="306.6"/>
+  <line class="cls-3" x1="30.54" y1="353.11" x2="24.57" y2="353.11"/>
+  <text class="cls-40" transform="translate(11.65 402.46)"><tspan x="0" y="0">-2</tspan></text>
+  <text class="cls-40" transform="translate(11.81 355.91)"><tspan x="0" y="0">-1</tspan></text>
+  <text class="cls-40" transform="translate(13.43 309.2)"><tspan x="0" y="0">0</tspan></text>
+  <text class="cls-40" transform="translate(13.48 262.65)"><tspan x="0" y="0">1</tspan></text>
+  <text class="cls-40" transform="translate(13.57 216.11)"><tspan x="0" y="0">2</tspan></text>
+  <line class="cls-3" x1="30.54" y1="497.83" x2="24.57" y2="497.83"/>
+  <line class="cls-3" x1="30.54" y1="432.77" x2="24.57" y2="432.77"/>
+  <line class="cls-3" x1="30.54" y1="454.02" x2="24.57" y2="454.02"/>
+  <line class="cls-3" x1="30.54" y1="475.92" x2="24.57" y2="475.92"/>
+  <line class="cls-3" x1="31.44" y1="662.81" x2="25.47" y2="662.81"/>
+  <line class="cls-3" x1="30.54" y1="645.03" x2="24.57" y2="645.03"/>
+  <line class="cls-3" x1="30.54" y1="628.08" x2="24.57" y2="628.08"/>
+  <line class="cls-3" x1="30.54" y1="609.98" x2="24.57" y2="609.98"/>
+  <line class="cls-3" x1="30.54" y1="592.89" x2="24.57" y2="592.89"/>
+  <line class="cls-3" x1="30.54" y1="581.83" x2="24.57" y2="581.83"/>
+  <line class="cls-3" x1="31.44" y1="556.97" x2="25.47" y2="556.97"/>
+  <line class="cls-3" x1="31.44" y1="531.78" x2="25.47" y2="531.78"/>
+  <text class="cls-40" transform="translate(8.43 500.33)"><tspan x="0" y="0">0.0</tspan></text>
+  <text class="cls-40" transform="translate(8.49 480.84)"><tspan x="0" y="0">0.2</tspan></text>
+  <text class="cls-40" transform="translate(8.45 455.98)"><tspan x="0" y="0">0.4</tspan></text>
+  <text class="cls-40" transform="translate(8.39 434.62)"><tspan x="0" y="0">0.6</tspan></text>
+  <text class="cls-40" transform="translate(5.75 665.74)"><tspan x="0" y="0">0.00</tspan></text>
+  <text class="cls-40" transform="translate(0 648.55)"><tspan x="0" y="0">0.025</tspan></text>
+  <text class="cls-40" transform="translate(0 631.35)"><tspan x="0" y="0">0.050</tspan></text>
+  <text class="cls-40" transform="translate(0 614.16)"><tspan x="0" y="0">0.075</tspan></text>
+  <text class="cls-40" transform="translate(0 596.96)"><tspan x="0" y="0">0.100</tspan></text>
+  <text class="cls-40" transform="translate(4.82 584.23)"><tspan x="0" y="0">0.00</tspan></text>
+  <text class="cls-40" transform="translate(4.89 559.48)"><tspan x="0" y="0">0.02</tspan></text>
+  <text class="cls-40" transform="translate(4.84 534.73)"><tspan x="0" y="0">0.04</tspan></text>
+  <text class="cls-39" transform="translate(105.55 416.67)"><tspan x="0" y="0">MSRC warning t = 495</tspan></text>
+  <text class="cls-39" transform="translate(250.44 416.67)"><tspan x="0" y="0">true tipping point = 5</tspan><tspan class="cls-44" x="109.52" y="0">1</tspan><tspan x="114.86" y="0">1</tspan></text>
+  <text class="cls-39" transform="translate(406.35 417.87)"><tspan x="0" y="0">lead= 16</tspan></text>
+  <text class="cls-36" transform="translate(37.12 444.88)"><tspan x="0" y="0">MSRC</tspan></text>
+  <text class="cls-36" transform="translate(38.71 523.87)"><tspan x="0" y="0">raw</tspan></text>
+  <text class="cls-36" transform="translate(37.17 603.73)"><tspan x="0" y="0">slow-only-pre</tspan></text>
+  <text class="cls-34" transform="translate(31.51 201.58)"><tspan x="0" y="0">Signal</tspan></text>
+  <text class="cls-34" transform="translate(31.15 417.46)"><tspan x="0" y="0">Sco</tspan><tspan class="cls-90" x="21" y="0">r</tspan><tspan x="26.96" y="0">e</tspan></text>
+  <line class="cls-23" x1="396.23" y1="380.34" x2="412.14" y2="380.34"/>
+  <text class="cls-39" transform="translate(418.83 384)"><tspan x="0" y="0">fast</tspan></text>
+  <line class="cls-8" x1="396.23" y1="362.41" x2="412.14" y2="362.41"/>
+  <text class="cls-39" transform="translate(418.78 364.81)"><tspan x="0" y="0">raw</tspan></text>
+  <line class="cls-26" x1="396.23" y1="345.95" x2="412.14" y2="345.95"/>
+  <text class="cls-39" transform="translate(418.73 349.52)"><tspan x="0" y="0">slow</tspan></text>
+  <line class="cls-11" x1="364.9" y1="437.5" x2="333.36" y2="437.5"/>
+  <text class="cls-39" transform="translate(372.47 440.41)"><tspan x="0" y="0">warning t</tspan></text>
+  <line class="cls-2" x1="364.9" y1="451.11" x2="333.23" y2="451.11"/>
+  <text class="cls-39" transform="translate(372.91 453.86)"><tspan x="0" y="0">true tipping point</tspan></text>
+  <text class="cls-33" transform="translate(6.09 13.3)"><tspan x="0" y="0">A</tspan></text>
+  <text class="cls-38" transform="translate(7.72 188.05)"><tspan x="0" y="0">B</tspan></text>
+</svg>

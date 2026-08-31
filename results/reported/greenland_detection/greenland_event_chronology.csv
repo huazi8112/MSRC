@@ -1,0 +1,10 @@
+event,published_onset_age_b2k,mapped_onset_age_b2k,event_index,published_uncertainty_years,reference
+DO-15,55800.0,55802.0,828,20.0,"Rasmussen et al. (2014), DOI 10.1016/j.quascirev.2014.09.007"
+DO-13,49280.0,49282.0,2132,20.0,"Rasmussen et al. (2014), DOI 10.1016/j.quascirev.2014.09.007"
+DO-12,46860.0,46862.0,2616,20.0,"Rasmussen et al. (2014), DOI 10.1016/j.quascirev.2014.09.007"
+DO-11,43340.0,43342.0,3320,20.0,"Rasmussen et al. (2014), DOI 10.1016/j.quascirev.2014.09.007"
+DO-10,41460.0,41462.0,3696,20.0,"Rasmussen et al. (2014), DOI 10.1016/j.quascirev.2014.09.007"
+DO-8,38220.0,38222.0,4344,20.0,"Rasmussen et al. (2014), DOI 10.1016/j.quascirev.2014.09.007"
+DO-7,35480.0,35482.0,4892,20.0,"Rasmussen et al. (2014), DOI 10.1016/j.quascirev.2014.09.007"
+DO-2,23340.0,23342.0,7320,20.0,"Rasmussen et al. (2014), DOI 10.1016/j.quascirev.2014.09.007"
+DO-1,14692.0,14692.0,9050,4.0,"Rasmussen et al. (2014), DOI 10.1016/j.quascirev.2014.09.007"

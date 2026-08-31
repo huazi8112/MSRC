@@ -1,0 +1,5 @@
+physical_lag_years,raw_irregular_correlation,regular_5yr_correlation,absolute_difference,n_raw_pairs,n_regular_pairs,raw_pair_tolerance_years,raw_pair_method,regular_pair_method,status
+20,0.6960588083731195,0.818994068817804,0.1229352604446845,39241,11980,0.25,"nearest actual-age pair within max(0.5*median_raw_spacing, 0.25 yr)",exact 4-sample separation on 5-year grid,OK
+40,0.6850447947842754,0.8157898617107391,0.1307450669264637,39248,11976,0.25,"nearest actual-age pair within max(0.5*median_raw_spacing, 0.25 yr)",exact 8-sample separation on 5-year grid,OK
+100,0.6804569180788258,0.7929872298700072,0.11253031179118145,39093,11964,0.25,"nearest actual-age pair within max(0.5*median_raw_spacing, 0.25 yr)",exact 20-sample separation on 5-year grid,OK
+200,0.6774703929831549,0.7655090670240322,0.08803867404087728,39047,11944,0.25,"nearest actual-age pair within max(0.5*median_raw_spacing, 0.25 yr)",exact 40-sample separation on 5-year grid,OK

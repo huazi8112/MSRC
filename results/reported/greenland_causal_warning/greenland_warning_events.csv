@@ -1,0 +1,3 @@
+event,role,first_alarm_lead_years,lead_samples,lead_ratio,status
+DO-2,test,655.0,131,0.7277777777777777,VALID
+DO-1,test,825.0,165,0.9166666666666666,VALID

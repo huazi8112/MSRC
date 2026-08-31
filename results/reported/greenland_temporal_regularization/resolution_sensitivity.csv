@@ -1,0 +1,4 @@
+series_label,data_version,resolution_years,AUROC,AUPRC,localization_MAE_years,selected_alpha,classification_threshold,slow_gate_threshold,causal_preprocessing,offline_core_mode,source_file,interpretation
+20-year,baseline20,20,0.9140625,0.8073412698412699,380.0,0.042958782681456,0.65,0.58,False,APR17 original centered/offline,greenland_highres\GREENLAND_HIGHRES_RESULTS.csv,frozen saved result; no rerun and no resolution-specific reselection
+10-year,regular10,10,0.953125,0.9362980769230768,180.0,0.0355490583073366,0.59,0.61,False,APR17 original centered/offline,greenland_highres\GREENLAND_HIGHRES_RESULTS.csv,frozen saved result; no rerun and no resolution-specific reselection
+5-year,regular5,5,0.9453125,0.8786075036075036,65.0,0.0179353678638746,0.55,0.59,False,APR17 original centered/offline,greenland_highres\GREENLAND_HIGHRES_RESULTS.csv,frozen saved result; no rerun and no resolution-specific reselection

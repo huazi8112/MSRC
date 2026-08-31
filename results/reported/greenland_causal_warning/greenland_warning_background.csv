@@ -1,0 +1,4 @@
+configuration,result_producing_path,background_alarms,background_years,alarms_per_1000_background_years,reduction_vs_original_percent
+original_tuning_baseline_tau50_kappa2.0,first-round 25_parameter_search continuous train+DO8 background path,434.0,16065.0,27.015250544662308,0.0
+frozen_final_tau60_kappa3,01_DO7_candidate_validation.csv; identical 16065-year continuous train+DO8 background path,295.0,16065.0,18.36290071584189,32.027649769585246
+previously_reported_approx_16.15_not_active_here,different prior active result path; provenance note only; not used in selection or final calculation,,,16.15,
